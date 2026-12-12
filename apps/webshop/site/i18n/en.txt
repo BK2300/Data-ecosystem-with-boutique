@@ -1,0 +1,740 @@
+# Danish ==> English. A Danish text ending in … matches the one text that starts with it.
+# ---------- menu, header, footer
+Hovedmenu ==> Main menu
+Menu ==> Menu
+Luk ==> Close
+Blomsterhuset, forside ==> Blomsterhuset, home page
+Ring til butikken på 32 54 30 64 ==> Call the shop on 32 54 30 64
+Mest populære ==> Most popular
+Buketter ==> Bouquets
+Sæson ==> Seasons
+Højtider ==> Holidays
+Bryllup ==> Wedding
+Bårebuketter ==> Funeral flowers
+Gaver og kort ==> Gifts and cards
+Gaver ==> Gifts
+Om os ==> About us
+Erhverv ==> Business
+Kurv ==> Basket
+Din kurv ==> Your basket
+Forside ==> Home
+Kontakt ==> Contact
+Hjælp ==> Help
+Udvalg ==> Shop
+Spørgsmål ==> Questions
+Åbningstider ==> Opening hours
+Mandag-fredag ==> Monday-Friday
+Lørdag ==> Saturday
+Søndag ==> Sunday
+Besøg os ==> Visit us
+Find vej ==> Get directions
+Vis kort ==> Show map
+Kortet hentes fra Google Maps. ==> The map is loaded from Google Maps.
+Kort over Blomsterhuset, Holmbladsgade 11 ==> Map of Blomsterhuset, Holmbladsgade 11
+Kom forbi og se alle blomsterne. Her kan du også hente din buket. ==> Drop by and see all the flowers. You can also pick up your bouquet here.
+Admin for butikken ==> Shop admin
+Blomsterhuset, Holmbladsgade 11, 2300 København S. CVR-nr. 20795700. Prototype. ==> Blomsterhuset, Holmbladsgade 11, 2300 København S. CVR no. 20795700. Prototype.
+Blomsterhuset, Holmbladsgade 11, 2300 København S. Telefon: ==> Blomsterhuset, Holmbladsgade 11, 2300 København S. Phone:
+Denne side er en prototype og modtager ikke ordrer endnu. ==> This site is a prototype and does not take orders yet.
+Prototype ==> Prototype
+Ring 32 54 30 64 ==> Call 32 54 30 64
+Ring til os på ==> Call us on
+Ring til os ==> Call us
+Åbent mandag-fredag 9:30-18:30, lørdag 10:00-18:00 og søndag 10:00-17:00. ==> Open Monday-Friday 9:30-18:30, Saturday 10:00-18:00 and Sunday 10:00-17:00.
+· Ring ==> · Call
+Levering fra i morgen ==> Delivery from tomorrow
+, du vælger selv tidsrummet ==> , you choose the time slot
+Afhentning i butikken, ==> Pickup in the shop,
+Amagerbro · ==> Amagerbro ·
+Håndbundne buketter ==> Hand-tied bouquets
+Blomsterhuset | Buketter fra Holmbladsgade, Amagerbro ==> Blomsterhuset | Bouquets from Holmbladsgade, Amagerbro
+Kurv og kasse ==> Basket and checkout
+Kasse ==> Checkout
+Luk menuen ==> Close the menu
+Tema ==> Theme
+Lys ==> Light
+Mørk ==> Dark
+Skift til lyst tema ==> Switch to light theme
+Skift til mørkt tema ==> Switch to dark theme
+Ofte stillede spørgsmål ==> Frequently asked questions
+# ---------- collections and holidays
+Alle buketter ==> All bouquets
+Mest populære buketter ==> Most popular bouquets
+Mest populære lige nu ==> Most popular right now
+Populære ==> Popular
+Se alle populære ==> See all popular
+Se alle buketter ==> See all bouquets
+Find den rigtige buket ==> Find the right bouquet
+De buketter, flest vælger hos os. Bundet i hånden på Holmbladsgade og leveret fra i morgen. ==> The bouquets most people choose with us. Made by hand on Holmbladsgade and delivered from tomorrow.
+Friske buketter, bundet i hånden. Til fødselsdag, tak og kærlighed. ==> Fresh bouquets, made by hand. For birthdays, thank-yous and love.
+Til fødselsdag, tak og kærlighed. ==> For birthdays, thank-yous and love.
+Buketter til ==> Bouquets for
+Månedens buket ==> Bouquet of the month
+Kærlighed ==> Love
+Kærlighedsbuketter ==> Love bouquets
+Romantiske buketter med roser til kæresten, konen eller hende, du holder af. Hele året, ikke kun til Valentinsdag. ==> Romantic bouquets with roses for your girlfriend, your wife or the one you care about. All year round, not just for Valentine's Day.
+Fødselsdag ==> Birthday
+Fødselsdagsbuketter ==> Birthday bouquets
+Buketter til fødselsdagen, med eller uden flag. Bestil i dag, så leverer vi i morgen. ==> Birthday bouquets, with or without flags. Order today and we'll deliver tomorrow.
+Tillykke ==> Congratulations
+Tillykke-buketter ==> Congratulations bouquets
+Til jubilæum, nyt job, nyt hjem og alle de andre store dage. ==> For anniversaries, a new job, a new home and all the other big days.
+Sig tak ==> Say thank you
+Tak ==> Thank you
+Buketter til at sige tak ==> Bouquets to say thank you
+Sig tak til en kollega, en nabo eller en god ven med en frisk buket… ==> Say thank you to a colleague, a neighbour or a good friend with a fresh bouquet.
+God bedring ==> Get well
+God bedring-buketter ==> Get well bouquets
+En hilsen til en, der er syg eller på hospitalet. Vi kan levere til hospitaler og plejehjem. ==> A greeting for someone who is ill or in hospital. We can deliver to hospitals and care homes.
+Ny baby ==> New baby
+Buketter til den nye baby ==> Bouquets for the new baby
+Lyse og rolige buketter til de nye forældre. ==> Light, calm bouquets for the new parents.
+Under 350 kr. ==> Under 350 kr.
+Buketter under 350 kr. ==> Bouquets under 350 kr.
+Smukke buketter til en mindre pris. ==> Beautiful bouquets for a smaller price.
+Forår ==> Spring
+Forårsbuketter ==> Spring bouquets
+Lyse og friske blomster, når foråret kommer. ==> Bright, fresh flowers as spring arrives.
+Sommer ==> Summer
+Sommerbuketter ==> Summer bouquets
+Lette sommerbuketter i lyse farver. ==> Light summer bouquets in bright colours.
+Efterår ==> Autumn
+Efterårsbuketter ==> Autumn bouquets
+Vinter ==> Winter
+Vinterbuketter ==> Winter bouquets
+Gran, kogler og dybrøde roser til den kolde tid. ==> Spruce, cones and deep red roses for the cold season.
+Dybe, varme farver til de mørke måneder. ==> Deep, warm colours for the dark months.
+Blomster efter årstiden. Vælg en årstid. ==> Flowers for the season. Choose a season.
+Buketter til årets højtider. Den næste højtid står først. ==> Bouquets for the holidays of the year. The next holiday comes first.
+Årets højtider ==> Holidays of the year
+Næste højtid ==> Next holiday
+Lige nu ==> Right now
+Nu ==> Now
+Valentinsdag ==> Valentine's Day
+Kærlighedsbuketter og romantiske roser til Valentinsdag den 14. februar. Du kan bestille dem hele året. ==> Love bouquets and romantic roses for Valentine's Day on 14 February. You can order them all year round.
+Kvindernes kampdag ==> International Women's Day
+Blomster til kvinderne i dit liv den 8. marts. ==> Flowers for the women in your life on 8 March.
+Påske ==> Easter
+Lyse og friske buketter til påskebordet og påskefrokosten. ==> Bright, fresh bouquets for the Easter table and Easter lunch.
+Konfirmation ==> Confirmation
+Buketter til konfirmanden og til festbordet. Konfirmationerne ligger i april og maj. ==> Bouquets for the confirmand and the party table. Confirmations take place in April and May.
+April og maj ==> April and May
+Mors dag ==> Mother's Day
+Sig tak til mor med en smuk buket. Mors dag er anden søndag i maj. ==> Say thank you to Mum with a beautiful bouquet. Mother's Day is the second Sunday in May.
+Studenter ==> Graduation
+Festlige buketter til den nye student, gerne med flag. ==> Festive bouquets for the new graduate, ideally with flags.
+Juni ==> June
+Allehelgen ==> All Saints' Day
+Hjerter og dekorationer til graven, når vi mindes vores kære den første søndag i november. ==> Hearts and arrangements for the grave, when we remember our loved ones on the first Sunday in November.
+Jul og nytår ==> Christmas and New Year
+Buketter og dekorationer med gran, kogler og dybrøde roser til jul og nytår. ==> Bouquets and arrangements with spruce, cones and deep red roses for Christmas and New Year.
+December ==> December
+Her kommer snart buketter. Ring gerne til os på ==> Bouquets are coming here soon. Feel free to call us on
+Se buketterne ==> See the bouquets
+Se mere ==> See more
+Se også ==> See also
+Se udvalget ==> See the range
+Flere buketter ==> More bouquets
+Læs mere ==> Read more
+# ---------- home page
+Blomster med duft af ==> Flowers with the scent of
+morgen ==> morning
+Friske buketter, bundet i hånden tidligt om morgenen hos Blomsterhuset på Holmbladsgade. Få dem leveret fra i morgen, eller hent dem hos os. ==> Fresh bouquets, made by hand early in the morning at Blomsterhuset on Holmbladsgade. Have them delivered from tomorrow, or pick them up from us.
+Bundet tidligt om morgenen ==> Made early in the morning
+leveringstidsrum ==> delivery time slots
+Næste dag ==> Next day
+tidligste levering ==> earliest delivery
+Sådan bestiller du ==> How to order
+Vælg din buket ==> Choose your bouquet
+Find en buket i udvalget. Du skal ikke oprette en konto. ==> Find a bouquet in our range. You don't need to create an account.
+Fortæl os hvor og hvornår ==> Tell us where and when
+Levering fra næste dag i tidsrummene ==> Delivery from the next day in the time slots
+eller ==> or
+. Eller hent den hos os. ==> . Or pick it up from us.
+Godkend nemt i appen ==> Approve easily in the app
+Godkend i appen, så binder vi buketten. ==> Approve in the app and we'll make the bouquet.
+Til jeres dag ==> For your day
+Brudebuketter og buketter til brudepigerne. Fortæl os om jeres dag, farver og stemning, så sammensætter vi blomsterne sammen med jer. ==> Bridal bouquets and bouquets for the bridesmaids. Tell us about your day, colours and mood, and we'll put the flowers together with you.
+Brudebuketter og buketter til brudepigerne. ==> Bridal bouquets and bouquets for the bridesmaids.
+Blomster til jeres dag. Brudebuketter og buketter til brudepigerne. ==> Flowers for your day. Bridal bouquets and bouquets for the bridesmaids.
+Se bryllupsbuketterne ==> See the wedding bouquets
+Book en snak ==> Book a chat
+Blomster til det sidste farvel. Bårebuketter, hjerter og gravdekorationer, bundet med omtanke. ==> Flowers for the last goodbye. Funeral bouquets, hearts and grave arrangements, made with care.
+Bårebuketter, hjerter og gravdekorationer, bundet med omtanke. ==> Funeral bouquets, hearts and grave arrangements, made with care.
+Blomster til en bisættelse eller begravelse leverer vi i kirken eller kapellet i god tid før ceremonien. ==> We deliver flowers for a funeral or burial to the church or chapel in good time before the ceremony.
+Se hjertet ==> See the heart
+år på Holmbladsgade ==> years on Holmbladsgade
+Blomsterhuset har ligget på Holmbladsgade på Amagerbro i over 28 år… ==> Blomsterhuset has been on Holmbladsgade in Amagerbro for more than 28 years. The flowers are made into bouquets by hand every morning, and you can have them delivered or pick them up from us.
+Se alle spørgsmål ==> See all questions
+Blomsterhuset udefra… ==> Blomsterhuset from outside: a corner shop with a green awning showing the phone number, and flowers and plants on the pavement
+# ---------- about us, business
+Om Blomsterhuset ==> About Blomsterhuset
+En blomsterbutik på Holmbladsgade på Amagerbro, hvor buketterne bliver bundet i hånden hver morgen. ==> A flower shop on Holmbladsgade in Amagerbro, where the bouquets are made by hand every morning.
+Blomster til virksomheder ==> Flowers for businesses
+Vi laver blomster til kontorer, butikker, restauranter og hoteller. Virksomheder kan betale med faktura. ==> We make flowers for offices, shops, restaurants and hotels. Businesses can pay by invoice.
+Til kontoret og butikken ==> For the office and the shop
+Buketter og dekorationer til receptionen, mødelokalet eller butiksvinduet. ==> Bouquets and arrangements for the reception, the meeting room or the shop window.
+Buketter til medarbejdere, kunder og samarbejdspartnere ved jubilæer, fødselsdage og tak. ==> Bouquets for employees, customers and partners for anniversaries, birthdays and thank-yous.
+Arrangementer ==> Events
+Blomster til åbninger, fester, konferencer og mindehøjtideligheder. ==> Flowers for openings, parties, conferences and memorial events.
+Lad os tage en snak ==> Let's have a chat
+Ring til os, så finder vi en løsning, der passer til jer. Vi sender faktura. ==> Call us and we'll find a solution that suits you. We send an invoice.
+# ---------- products: names
+Hvid morgen ==> White morning
+Roser og liljer ==> Roses and lilies
+Bordeaux og blå ==> Burgundy and blue
+Brudebuket, bordeaux og blå ==> Bridal bouquet, burgundy and blue
+Brudebuket, hvid ==> Bridal bouquet, white
+Brudebuket, rød og hvid ==> Bridal bouquet, red and white
+Brudebuket, vinterhvid ==> Bridal bouquet, winter white
+Brudepigebuket ==> Bridesmaid bouquet
+Bårebuket ==> Funeral bouquet
+Bårebuket, rosa og hvid ==> Funeral bouquet, pink and white
+Fødselsdagsbuket med flag ==> Birthday bouquet with flags
+Gravdekoration med gran ==> Grave arrangement with spruce
+Hjerte af hvide roser ==> Heart of white roses
+Hjerte af mos ==> Moss heart
+Hvide tulipaner og roser ==> White tulips and roses
+Kaskadebuket, røde roser ==> Cascade bouquet, red roses
+Kærlighedsbuket, rød og hvid ==> Love bouquet, red and white
+Lilla og creme ==> Lilac and cream
+Orange solskin ==> Orange sunshine
+Orkidé og kogler ==> Orchid and cones
+Pastel ==> Pastel
+Rosa fest ==> Pink party
+Røde roser og anemoner ==> Red roses and anemones
+Sol og himmel ==> Sun and sky
+Åbent hjerte, rød og hvid ==> Open heart, red and white
+# ---------- products: short texts
+Gule roser, hvide liljer, blå ridderspore og lilla asters. ==> Yellow roses, white lilies, blue delphinium and purple asters.
+Et åbent hjerte af røde og hvide roser, nelliker og fint grønt. ==> An open heart of red and white roses, carnations and delicate greenery.
+Bordeaux georginer, hvide lisianthus og blå mandstro. ==> Burgundy dahlias, white lisianthus and blue eryngium.
+Mørke georginer, hvide lisianthus og blå mandstro. ==> Dark dahlias, white lisianthus and blue eryngium.
+Hvide roser med brudeslør og eukalyptus. ==> White roses with gypsophila and eucalyptus.
+Hvide roser med eukalyptus og et blankt satinbånd. ==> White roses with eucalyptus and a shiny satin ribbon.
+Rund brudebuket af røde og cremefarvede roser. ==> Round bridal bouquet of red and cream roses.
+Hvide amaryllis, bordeaux krysantemum, ferskenfarvede nelliker og fyr. ==> White amaryllis, burgundy chrysanthemums, peach carnations and pine.
+Mindre buket i samme stil som brudebuketten. ==> Smaller bouquet in the same style as the bridal bouquet.
+Pink roser og hvide liljer i en rolig, høj buket. ==> Pink roses and white lilies in a calm, tall bouquet.
+Pink roser, hvide liljer og løvemund i en høj buket. ==> Pink roses, white lilies and snapdragons in a tall bouquet.
+Roser i kobber og bordeaux med gran, bær og små Dannebrogsflag. ==> Copper and burgundy roses with spruce, berries and small Danish flags.
+Gran, dybrøde roser, grankogler og tørrede strå. ==> Spruce, deep red roses, pine cones and dried grasses.
+Et stort hjerte af hvide og cremefarvede roser med fint grønt. ==> A large heart of white and cream roses with delicate greenery.
+Mørkerøde roser, hvide kalla og brudeslør på et hjerte af mos. ==> Dark red roses, white calla lilies and gypsophila on a heart of moss.
+Hvide roser, fyldte tulipaner og hvid løvemund. Rent og lyst. ==> White roses, double tulips and white snapdragons. Clean and bright.
+Dybrøde roser, der løber ud i en lang kaskade af brudeslør. ==> Deep red roses flowing into a long cascade of gypsophila.
+Røde og cremefarvede roser med brudeslør. Romantisk og klassisk. ==> Red and cream roses with gypsophila. Romantic and classic.
+Cremefarvede og lilla roser med vibeæg, julerose og bregne. ==> Cream and lilac roses with fritillaries, Christmas rose and fern.
+Orange og ferskenfarvede roser med gyldenris, blå mandstro og løvemund. ==> Orange and peach roses with goldenrod, blue eryngium and snapdragons.
+Rosa orkidéer, lilla roser, røde nelliker og små grankogler. ==> Pink orchids, lilac roses, red carnations and small pine cones.
+Lyserøde, lilla og ferskenfarvede roser med levkøj og alstroemeria. ==> Pink, lilac and peach roses with stocks and alstroemeria.
+Lyserøde roser, bordeaux krysantemum og røde nelliker i rosa papir. ==> Pink roses, burgundy chrysanthemums and red carnations in pink paper.
+Røde roser, lilla anemoner og bordeaux krysantemum med eukalyptus. ==> Red roses, purple anemones and burgundy chrysanthemums with eucalyptus.
+# ---------- products: long texts
+Dybe bordeauxfarver mod hvidt og blåt… ==> Deep burgundy against white and blue. The dark dahlias give the bouquet weight, the white lisianthus soften it, and the blue eryngium adds a cool, almost woodland feel. Made by hand with eucalyptus and a soft silk ribbon.
+En blød og naturlig brudebuket… ==> A soft and natural bridal bouquet of white roses, gypsophila and eucalyptus. Ask us if you would like other colours or ribbons.
+En blød og romantisk buket i lilla og creme… ==> A soft and romantic bouquet in lilac and cream. Cream and lilac roses stand together with chequered fritillaries and deep red Christmas roses, while fern and silver leaves give it a light, natural look.
+En blød og romantisk buket i pastelfarver… ==> A soft and romantic bouquet in pastel colours. Roses in pink, lilac and peach stand together with fragrant purple stocks, pink alstroemeria and lisianthus, and fresh green leaves give it a calm feel.
+En brudebuket til jer, der gerne vil have farve… ==> A bridal bouquet for couples who want colour. Deep burgundy dahlias and soft white lisianthus meet cool blue eryngium and small light blue flowers. It is loosely tied with eucalyptus and a cream silk ribbon and is beautiful for an autumn or winter wedding.
+En dyb og romantisk buket… ==> A deep and romantic bouquet. Bright red roses stand against dark purple anemones and round burgundy chrysanthemums, and round eucalyptus leaves and fresh sprigs of thuja make it light and green.
+En festlig og fyldig buket i rosa og bordeaux… ==> A festive, full bouquet in pink and burgundy. Pink roses and alstroemeria meet large burgundy chrysanthemums and deep red carnations, and sprigs of pine and eucalyptus keep it fresh. Wrapped in soft pink paper, ready to give.
+En glad og farverig buket… ==> A happy, colourful bouquet that brightens up the living room. Large orange and peach roses stand together with yellow goldenrod, blue eryngium and pink snapdragons, and eucalyptus ties it all together.
+En høj og fyldig buket med pink roser… ==> A tall, full bouquet of pink roses and white lilies that stand out against white snapdragons and gypsophila. Some of the lilies are still in bud, so the bouquet changes from day to day.
+En lang, liggende dekoration af friske grangrene… ==> A long, flat arrangement of fresh spruce branches with deep red roses, pine cones, dried grasses and a natural-coloured ribbon. It is made to lie on the grave or the gravestone and stays beautiful in the cold season.
+En lys og elegant buket i hvidt og grønt… ==> A light and elegant bouquet in white and green. Large and small white roses, double white tulips and tall white snapdragons sit among fresh eucalyptus leaves. It suits almost any occasion.
+En mindre rund buket af røde og cremefarvede roser… ==> A smaller round bouquet of red and cream roses with gypsophila and lace. It matches the bridal bouquet and is easy to hold all day.
+En ren og rolig buket af hvide roser… ==> A clean and calm bouquet of white roses. Gypsophila and fresh eucalyptus leaves make it light and airy, and a white satin ribbon holds it together. It looks just as good on a coffee table as in a hand.
+En romantisk kærlighedsbuket… ==> A romantic love bouquet with red and cream roses, surrounded by gypsophila and tied with a wide lace ribbon. For your girlfriend, your wife or the one you care about. For Valentine's Day, your anniversary or just because.
+En rund, klassisk brudebuket… ==> A round, classic bridal bouquet of red and cream roses with gypsophila and lace. Tell us about the dress and your day, and we'll adjust the size, colours and ribbon.
+En stor brudebuket til vinterbrylluppet… ==> A large bridal bouquet for a winter wedding. White amaryllis shine between small burgundy chrysanthemums, peach carnations and orange berries, and sprigs of pine, eucalyptus and waxflower make it airy. Tied with a deep red silk ribbon.
+En stor og romantisk brudebuket… ==> A large and romantic bridal bouquet. The deep red roses sit close together at the top and flow into a long cascade of gypsophila and delicate greenery that falls softly along the dress. Tied with a pink satin ribbon and a small charm with an initial.
+En varm og festlig buket med kobberfarvede roser… ==> A warm and festive bouquet with copper roses, dark red carnations and a pink orchid. Grey eucalyptus, spruce, pine cones and red berries make it cosy and wintry, and the small Danish flags make it ready for the birthday.
+En varm og lidt eksotisk buket… ==> A warm and slightly exotic bouquet with pink cymbidium orchids, lilac roses and deep red carnations. Small pine cones, red skimmia and fresh sprigs make it cosy and wintry.
+En værdig bårebuket af pink roser… ==> A dignified funeral bouquet of pink roses, white lilies and snapdragons with calm greenery. If you would like it lighter, darker or without lilies, just tell us and we'll adjust it.
+Et hjerte af frisk, grøn mos… ==> A heart of fresh green moss with an arc of dark red roses, white calla lilies and gypsophila. The heart can stand by the coffin during the funeral and be placed on the grave afterwards.
+Et smukt og stille hjerte… ==> A beautiful, quiet heart, densely covered with white and cream roses, small white flowers and waxflower, with an edge of delicate greenery. The heart can stand by the coffin or urn and be placed on the grave afterwards.
+En lys og glad buket, der minder om en sommerdag… ==> A bright and happy bouquet that feels like a summer day. Yellow roses and large white lilies stand among blue delphinium and small purple asters, and fresh greenery makes it light and airy.
+Et åbent hjerte i rødt og hvidt… ==> An open heart in red and white. Deep red roses and red carnations alternate with white roses, lisianthus and ammi, and delicate greenery and small pink flowers make it light. At the bottom the flowers run out into a small tail. The heart can stand by the coffin or urn and be placed on the grave afterwards.
+# ---------- products: facts
+Roser, liljer, ridderspore, asters og grønt ==> Roses, lilies, delphinium, asters and greenery
+Røde roser, hvide roser, nelliker, lisianthus, ammi, voksblomst og grønt ==> Red roses, white roses, carnations, lisianthus, ammi, waxflower and greenery
+Gul, hvid, blå og lilla ==> Yellow, white, blue and purple
+Rød, hvid og grøn ==> Red, white and green
+Blomster ==> Flowers
+Farver ==> Colours
+Passer til ==> Suits
+Duft ==> Scent
+Amaryllis, krysantemum, nelliker, voksblomst, orange bær, fyr og eukalyptus ==> Amaryllis, chrysanthemums, carnations, waxflower, orange berries, pine and eucalyptus
+Cymbidium-orkidé, roser, nelliker, skimmia, grankogler og grønt ==> Cymbidium orchid, roses, carnations, skimmia, pine cones and greenery
+Georginer, lisianthus, blå mandstro, lyseblå småblomster og eukalyptus ==> Dahlias, lisianthus, blue eryngium, small light blue flowers and eucalyptus
+Gran, røde roser, grankogler og tørrede strå ==> Spruce, red roses, pine cones and dried grasses
+Hvide og cremefarvede roser, hvide småblomster, voksblomst og fint grønt ==> White and cream roses, small white flowers, waxflower and delicate greenery
+Hvide roser, brudeslør og eukalyptus ==> White roses, gypsophila and eucalyptus
+Hvide roser, buketroser, fyldte tulipaner, løvemund og eukalyptus ==> White roses, spray roses, double tulips, snapdragons and eucalyptus
+Mos, mørkerøde roser, hvide kalla, brudeslør og grønt ==> Moss, dark red roses, white calla lilies, gypsophila and greenery
+Pink roser, hvide liljer, løvemund og grønt ==> Pink roses, white lilies, snapdragons and greenery
+Pink roser, hvide liljer, løvemund, brudeslør og grønt ==> Pink roses, white lilies, snapdragons, gypsophila and greenery
+Roser, anemoner, krysantemum, eukalyptus og thuja ==> Roses, anemones, chrysanthemums, eucalyptus and thuja
+Roser, gyldenris, blå mandstro, løvemund og eukalyptus ==> Roses, goldenrod, blue eryngium, snapdragons and eucalyptus
+Roser, krysantemum, nelliker, alstroemeria, skimmia, fyr og eukalyptus ==> Roses, chrysanthemums, carnations, alstroemeria, skimmia, pine and eucalyptus
+Roser, levkøj, alstroemeria, lisianthus og eukalyptus ==> Roses, stocks, alstroemeria, lisianthus and eucalyptus
+Roser, nelliker, orkidé, røde bær, eukalyptus, gran og grankogler ==> Roses, carnations, orchid, red berries, eucalyptus, spruce and pine cones
+Roser, vibeæg, julerose, bregne, sølvblad og eukalyptus ==> Roses, fritillaries, Christmas rose, fern, silver leaf and eucalyptus
+Røde roser, brudeslør og fint grønt ==> Red roses, gypsophila and delicate greenery
+Røde roser, cremefarvede roser og brudeslør ==> Red roses, cream roses and gypsophila
+Bordeaux, hvid og blå ==> Burgundy, white and blue
+Dybrød, hvid og lyserød ==> Deep red, white and pink
+Grøn, dybrød og natur ==> Green, deep red and natural
+Grøn, mørkerød og hvid ==> Green, dark red and white
+Hvid ==> White
+Hvid og grøn ==> White and green
+Hvid, bordeaux, fersken og grøn ==> White, burgundy, peach and green
+Hvid, creme og grøn ==> White, cream and green
+Kobber, bordeaux og grøn ==> Copper, burgundy and green
+Lilla, creme og bordeaux ==> Lilac, cream and burgundy
+Lyserød, lilla og fersken ==> Pink, lilac and peach
+Orange, fersken, gul og pink ==> Orange, peach, yellow and pink
+Pink, hvid og grøn ==> Pink, white and green
+Rosa, bordeaux og grøn ==> Pink, burgundy and green
+Rosa, lilla og dybrød ==> Pink, lilac and deep red
+Rød, creme og hvid ==> Red, cream and white
+Rød, lilla og bordeaux ==> Red, purple and burgundy
+Begravelse og bisættelse ==> Funeral and burial
+Bisættelse og begravelse ==> Funeral and burial
+Begravelse, bisættelse og gravsted ==> Funeral, burial and grave
+Brudepiger og andre i bryllupsfølget ==> Bridesmaids and others in the wedding party
+Bryllup, gerne i efterår og vinter ==> Wedding, ideally in autumn and winter
+Bryllup, især om vinteren ==> Wedding, especially in winter
+Fødselsdag, Mors dag og ny baby ==> Birthday, Mother's Day and new baby
+Fødselsdag, jubilæum og julehygge ==> Birthday, anniversary and Christmas
+Fødselsdag, jubilæum og store øjeblikke ==> Birthday, anniversary and big moments
+Fødselsdag, tak og god bedring ==> Birthday, thank you and get well
+Fødselsdag, tak og julehygge ==> Birthday, thank you and Christmas
+Fødselsdag, tak og til mor ==> Birthday, thank you and for Mum
+Fødselsdag, tillykke og kærlighed ==> Birthday, congratulations and love
+Fødselsdag, tillykke og tak ==> Birthday, congratulations and thank you
+Gravsted, mindedage og jul ==> Grave, memorial days and Christmas
+Kærlighed, Valentinsdag og fødselsdag ==> Love, Valentine's Day and birthday
+Kærlighed, Valentinsdag, årsdag og fødselsdag ==> Love, Valentine's Day, anniversary and birthday
+Tak, fødselsdag og nyt hjem ==> Thank you, birthday and new home
+Tak, ny baby, konfirmation og forår ==> Thank you, new baby, confirmation and spring
+Frisk duft af fyr ==> Fresh scent of pine
+Frisk duft af gran ==> Fresh scent of spruce
+Frisk duft af gran og eukalyptus ==> Fresh scent of spruce and eucalyptus
+Frisk og grøn fra eukalyptus ==> Fresh and green from the eucalyptus
+Let duft af roser og frisk eukalyptus ==> Light scent of roses and fresh eucalyptus
+Let og frisk duft ==> Light, fresh scent
+Let rosenduft ==> Light rose scent
+Let rosenduft og frisk eukalyptus ==> Light rose scent and fresh eucalyptus
+Let rosenduft og frisk fyr ==> Light rose scent and fresh pine
+Levkøjen dufter sødt og krydret ==> The stocks smell sweet and spicy
+Liljerne dufter kraftigt ==> The lilies have a strong scent
+Liljerne dufter kraftigt og sødt ==> The lilies have a strong, sweet scent
+Mild duft af roser og gran ==> Mild scent of roses and spruce
+Mild rosenduft ==> Mild rose scent
+Svag rosenduft ==> Faint rose scent
+Liljer er giftige for katte. ==> Lilies are poisonous to cats.
+Vasen på billedet medfølger ikke ==> The vase in the picture is not included
+Vaserne på billederne følger ikke med. ==> The vases in the pictures are not included.
+Pleje af blomsterne ==> Flower care
+Skær stilkene skråt over, brug rent vand og stil buketten køligt og væk fra direkte sol. ==> Cut the stems at an angle, use clean water and keep the bouquet somewhere cool and out of direct sunlight.
+Skær stilkene skråt over, giv dem rent vand hver anden dag, og stil buketten køligt og væk fra direkte sol og frugt. ==> Cut the stems at an angle, give them clean water every other day, and keep the bouquet somewhere cool, away from direct sunlight and fruit.
+Spørgsmål til buketten? Ring til os på ==> Questions about the bouquet? Call us on
+Læg i kurven ==> Add to basket
+Læg i kurven, ==> Add to basket,
+Lagt i kurven ==> Added to basket
+Fortsæt med at handle ==> Continue shopping
+Gå til kassen ==> Go to checkout
+Giv noget ekstra med ==> Add something extra
+Vin ==> Wine
+Sørgebånd ==> Funeral ribbon
+Et bånd med tekst på buketten. Den ene ende har jeres hilsen, den anden jeres navne. ==> A ribbon with text on the bouquet. One end has your message, the other your names.
+Ja, tilføj sørgebånd (+95 kr.) ==> Yes, add a funeral ribbon (+95 kr.)
+Tekst på båndet ==> Text on the ribbon
+Skriv selv eller tryk på et forslag ==> Write your own or tap a suggestion
+Tak for alt ==> Thank you for everything
+Hvil i fred ==> Rest in peace
+Vi savner dig ==> We miss you
+Æret være dit minde ==> Honoured be your memory
+Fra (jeres navne) ==> From (your names)
+fx Anne og Peter ==> e.g. Anne and Peter
+af 80 tegn i alt, så teksten kan stå pænt på båndet. ==> of 80 characters in total, so the text fits nicely on the ribbon.
+Skriv teksten til båndet ==> Write the text for the ribbon
+Se buketten ==> See the bouquet
+# ---------- product photos (alt texts)
+Brud med en buket af hvide roser, brudeslør og eukalyptus ==> Bride holding a bouquet of white roses, gypsophila and eucalyptus
+Brud med en rund buket af røde og cremefarvede roser og blondebånd ==> Bride with a round bouquet of red and cream roses and a lace ribbon
+Brudebuket med dybrøde roser og brudeslør, bundet med et lyserødt satinbånd ==> Bridal bouquet of deep red roses and gypsophila, tied with a pink satin ribbon
+Brudebuket med hvide amaryllis, bordeaux krysantemum, ferskenfarvede nelliker og fyr ==> Bridal bouquet with white amaryllis, burgundy chrysanthemums, peach carnations and pine
+Buket af hvide roser og eukalyptus med et hvidt satinbånd ==> Bouquet of white roses and eucalyptus with a white satin ribbon
+Buket med bordeauxfarvede georginer, hvide lisianthus og blå mandstro i en hånd ==> Bouquet of burgundy dahlias, white lisianthus and blue eryngium held in a hand
+Buket med cremefarvede og lilla roser, vibeæg og bregne i en glasvase ==> Bouquet of cream and lilac roses, fritillaries and fern in a glass vase
+Buket med hvide roser, tulipaner og løvemund i en blå og hvid vase ==> Bouquet of white roses, tulips and snapdragons in a blue and white vase
+Buket med kobberfarvede roser, mørkerøde nelliker, orkidé, gran og små Dannebrogsflag i en glasvase ==> Bouquet of copper roses, dark red carnations, an orchid, spruce and small Danish flags in a glass vase
+Buket med lyserøde roser, bordeaux krysantemum og røde nelliker i rosa papir, holdt i en hånd ==> Bouquet of pink roses, burgundy chrysanthemums and red carnations in pink paper, held in a hand
+Buket med lyserøde, lilla og ferskenfarvede roser og levkøj i en lyseblå vase ==> Bouquet of pink, lilac and peach roses and stocks in a light blue vase
+Buket med orange og ferskenfarvede roser, gyldenris og blå mandstro i en gul vase ==> Bouquet of orange and peach roses, goldenrod and blue eryngium in a yellow vase
+Buket med rosa orkidéer, lilla roser, røde nelliker og grankogler i en glasvase ==> Bouquet of pink orchids, lilac roses, red carnations and pine cones in a glass vase
+Buket med røde roser, lilla anemoner og bordeaux krysantemum i en hvid vase med grønne blade ==> Bouquet of red roses, purple anemones and burgundy chrysanthemums in a white vase with green leaves
+Hjerte af grøn mos med mørkerøde roser, hvide kalla og brudeslør på en gravsten ==> Heart of green moss with dark red roses, white calla lilies and gypsophila on a gravestone
+Hjerte af hvide og cremefarvede roser med fint grønt ==> Heart of white and cream roses with delicate greenery
+Høj buket med pink roser, hvide liljer og løvemund ==> Tall bouquet of pink roses, white lilies and snapdragons
+Liggende gravdekoration af gran med røde roser, grankogler og tørrede strå på sort granit ==> Flat grave arrangement of spruce with red roses, pine cones and dried grasses on black granite
+Nærbillede af georginer, lisianthus og blå mandstro med et cremefarvet silkebånd ==> Close-up of dahlias, lisianthus and blue eryngium with a cream silk ribbon
+Rund buket af røde og cremefarvede roser med stort blondebånd foran et gardin ==> Round bouquet of red and cream roses with a large lace ribbon in front of a curtain
+Rund buket af røde og cremefarvede roser på en lænestol, med blondebånd ==> Round bouquet of red and cream roses on an armchair, with a lace ribbon
+Den lange kaskade af brudeslør og grønt under de røde roser ==> The long cascade of gypsophila and greenery below the red roses
+Nærbillede af lyserøde roser, røde nelliker og bordeaux krysantemum ==> Close-up of pink roses, red carnations and burgundy chrysanthemums
+Nærbillede af rosa orkidéer, lilla roser og røde nelliker ==> Close-up of pink orchids, lilac roses and red carnations
+Nærbillede af ternede vibeæg, julerose og en cremefarvet rose ==> Close-up of chequered fritillaries, a Christmas rose and a cream rose
+Nærbillede af hvid amaryllis, bordeaux krysantemum og orange bær ==> Close-up of white amaryllis, burgundy chrysanthemums and orange berries
+Nærbillede af bordeaux krysantemum, lilla anemone og røde roser ==> Close-up of burgundy chrysanthemums, a purple anemone and red roses
+Nærbillede af orange og ferskenfarvede roser med gyldenris og mandstro ==> Close-up of orange and peach roses with goldenrod and eryngium
+Nærbillede af hvide roser, buketroser og fyldte tulipaner ==> Close-up of white roses, spray roses and double tulips
+Nærbillede af lilla levkøj, alstroemeria og roser i pastelfarver ==> Close-up of purple stocks, alstroemeria and roses in pastel colours
+Buket med gule roser, hvide liljer, blå ridderspore og lilla asters i en glasvase ==> Bouquet of yellow roses, white lilies, blue delphinium and purple asters in a glass vase
+Åbent hjerte af røde og hvide roser, røde nelliker og fint grønt ==> Open heart of red and white roses, red carnations and delicate greenery
+# ---------- gifts and cards
+Gør gaven lidt større. Kort og vin bliver leveret sammen med buketten. ==> Make the gift a little bigger. Cards and wine are delivered together with the bouquet.
+Kort ==> Card
+Håndskrevet kort ==> Handwritten card
+Vi skriver din hilsen i hånden på et smukt kort, som følger med buketten. ==> We write your message by hand on a beautiful card that comes with the bouquet.
+Sidste hilsen-kort ==> Farewell card
+Et stille kort til bisættelsen eller begravelsen. Vi skriver din hilsen i hånden. ==> A quiet card for the funeral or burial. We write your message by hand.
+Motiv ==> Design
+Uden motiv ==> No design
+Vælg først et motiv. ==> Choose a design first.
+Hyggevin ==> Hygge wine
+Festvin ==> Celebration wine
+Luksusvin ==> Luxury wine
+En god og let vin til hverdagen og hyggen. ==> A good, light wine for everyday and cosy evenings.
+Mere fylde og smag. Til fødselsdagen og den gode middag. ==> More body and flavour. For birthdays and a good dinner.
+Til de helt store dage. En flaske, man husker. ==> For the really big days. A bottle to remember.
+Hvilken slags vin? ==> What kind of wine?
+Rød ==> Red
+Bobler ==> Sparkling
+Rosé ==> Rosé
+Vælg først hvilken slags vin du vil have. ==> First choose what kind of wine you want.
+Vælg først, hvor meget vinen må koste. Bagefter vælger du rød, hvid, bobler eller rosé. ==> First choose how much the wine may cost. Then you choose red, white, sparkling or rosé.
+Vi sælger kun vin til personer over 18 år. ==> We only sell wine to people over 18.
+Vi sælger kun vin til personer, der er fyldt 18 år. ==> We only sell wine to people aged 18 or over.
+Antal ==> Quantity
+Flere ==> More
+Færre ==> Fewer
+Vælg ==> Choose
+Fortryd ==> Cancel
+Kort og vin bliver leveret sammen med en buket. Vælg også en buket. ==> Cards and wine are delivered together with a bouquet. Please choose a bouquet too.
+Tilføj kort eller vin ==> Add a card or wine
+Hånd der holder et kort med teksten Du er guld værd ==> Hand holding a card that says "Du er guld værd" (You're worth your weight in gold)
+Hånd der holder et kort med teksten En sidste hilsen ==> Hand holding a card that says "En sidste hilsen" (A last farewell)
+Fem flasker vin: rød, hvid, mousserende, rosé og pinot noir ==> Five bottles of wine: red, white, sparkling, rosé and pinot noir
+Seks flasker vin, blandt andet bordeaux, riesling, crémant og rosé ==> Six bottles of wine, including Bordeaux, Riesling, Crémant and rosé
+Tre flasker vin: rød, mousserende og rosé ==> Three bottles of wine: red, sparkling and rosé
+# ---------- checkout
+Bestilling ==> Order
+Din bestilling ==> Your order
+Kurven er tom ==> Your basket is empty
+Vælg en buket for at komme i gang. ==> Choose a bouquet to get started.
+Brug for hjælp? Ring til os på ==> Need help? Call us on
+Levering eller afhentning ==> Delivery or pickup
+Levering ==> Delivery
+Afhentning ==> Pickup
+Afhentning i butikken ==> Pickup in the shop
+Vi kører buketten ud til modtageren. ==> We drive the bouquet out to the recipient.
+Holmbladsgade 11. Hent den i vores åbningstid. ==> Holmbladsgade 11. Pick it up during our opening hours.
+Hvor skal buketten hen? ==> Where is the bouquet going?
+Til en bisættelse eller begravelse ==> For a funeral or burial
+Vi leverer buketten i kirken eller kapellet i god tid før ceremonien. ==> We deliver the bouquet to the church or chapel in good time before the ceremony.
+Til en adresse ==> To an address
+For eksempel til de pårørende eller til et hjem. ==> For example to the family or to a home.
+Afdødes navn ==> Name of the deceased
+Kirkens adresse ==> Church address
+fx Sundby Kirke ==> e.g. Sundby Church
+Dagen for bisættelsen ==> Day of the funeral
+Tidspunkt for bisættelsen ==> Time of the funeral
+Vælg tidspunkt ==> Choose a time
+Vælg dagen for bisættelsen ==> Choose the day of the funeral
+Vælg dagen for bisættelsen i kalenderen, og skriv kirkens adresse herunder. ==> Choose the day of the funeral in the calendar, and enter the church's address below.
+Modtager ==> Recipient
+Modtagerens navn ==> Recipient's name
+Vej og husnummer ==> Street and house number
+Etage og dør ==> Floor and door
+fx st. tv eller 2. th ==> e.g. 2nd floor, left
+Navn på dørklokken ==> Name on the doorbell
+Postnummer ==> Postcode
+By ==> Town
+Adressen er ==> The address is
+Bolig ==> Home
+Arbejdsplads ==> Workplace
+Hospital eller plejehjem ==> Hospital or care home
+Kirke eller kapel ==> Church or chapel
+Andet ==> Other
+Modtagerens mobilnummer ==> Recipient's mobile number
+Jeg kender ikke nummeret ==> I don't know the number
+Skriv modtagerens nummer, ikke dit eget. Vi ringer kun, hvis vi har svært ved at finde frem til modtageren. ==> Enter the recipient's number, not your own. We only call if we have trouble finding the recipient.
+Uden nummer kan det være svært at finde modtageren, og vi kan ikke garantere, at leveringen lykkes. ==> Without a number it can be hard to find the recipient, and we cannot guarantee that the delivery will succeed.
+Det er samme nummer som dit eget. Er det modtagerens? ==> That is the same number as your own. Is it the recipient's?
+Besked til chaufføren (valgfri) ==> Message for the driver (optional)
+fx ring på nederste klokke ==> e.g. ring the bottom bell
+Hvis ingen åbner døren ==> If nobody answers the door
+Stil den ved døren ==> Leave it by the door
+Friske blomster tåler ikke at stå længe ude i frost eller sol, så vælg det der passer til modtageren. ==> Fresh flowers don't cope well with standing outside for long in frost or sun, so choose what suits the recipient.
+Tag den med tilbage til butikken ==> Take it back to the shop
+Vi opbevarer buketten kølig hos os på Holmbladsgade 11… ==> We keep the bouquet cool with us at Holmbladsgade 11, and you or the recipient can pick it up when it suits you. We'll let you know.
+Hvis ingen åbner: stil den ved døren ==> If nobody answers: leave it by the door
+Leveringsdag og tidsrum ==> Delivery day and time slot
+Afhentningsdag ==> Pickup day
+Vælg dag ==> Choose a day
+Bestil senest dagen før, så leverer vi på den dag, du vælger. Du vælger selv tidsrummet: ==> Order by the day before and we'll deliver on the day you choose. You pick the time slot:
+Bestil senest dagen før. Du vælger selv dag og tidsrum: ==> Order by the day before. You pick the day and time slot:
+Bestil senest dagen før. Skal det gå hurtigere, så ring til os på ==> Order by the day before. If you need it sooner, call us on
+, så ser vi, om vi kan nå det. ==> , and we'll see if we can make it.
+, så ser vi, hvad vi kan gøre. ==> , and we'll see what we can do.
+Forrige uge ==> Previous week
+Næste uge ==> Next week
+Man ==> Mon
+Tir ==> Tue
+Ons ==> Wed
+Tor ==> Thu
+Fre ==> Fri
+Lør ==> Sat
+Søn ==> Sun
+jan ==> Jan
+feb ==> Feb
+mar ==> Mar
+apr ==> Apr
+maj ==> May
+jun ==> Jun
+jul ==> Jul
+aug ==> Aug
+sep ==> Sep
+okt ==> Oct
+nov ==> Nov
+dec ==> Dec
+I dag ==> Today
+I morgen ==> Tomorrow
+Fuldt ==> Full
+Dage med ==> Days marked
+er fuldt booket. Ring til os på ==> are fully booked. Call us on
+Tryk på den dag, du vil have buketten. ==> Tap the day you want the bouquet.
+Du har valgt ==> You have chosen
+Vælg tidsrum ==> Choose a time slot
+Vælg tidsrum: ==> Choose a time slot:
+Kort til buketten ==> Card for the bouquet
+Ja, tilføj et kort ==> Yes, add a card
+Din hilsen: ==> Your message:
+Kort: ==> Card:
+Vi skriver din hilsen i hånden. Selve hilsenen skriver du i kassen. ==> We write your message by hand. You write the message itself at checkout.
+Skriv din besked ==> Write your message
+af 200 tegn ==> of 200 characters
+Skriv mit navn på kortet ==> Write my name on the card
+Du har valgt et håndskrevet kort. Skriv din hilsen her, så skriver vi den i hånden. ==> You have chosen a handwritten card. Write your message here and we'll write it by hand.
+Dine oplysninger ==> Your details
+Dit navn ==> Your name
+E-mail (til ordrebekræftelse) ==> Email (for the order confirmation)
+Dit mobilnummer ==> Your mobile number
+Så vi kan ringe, hvis vi ikke kan finde adressen eller modtageren. Vi bruger kun nummeret til leveringen. ==> So we can call if we cannot find the address or the recipient. We only use the number for the delivery.
+Du har vin i kurven. Vi sælger kun vin til personer over 18 år. ==> You have wine in your basket. We only sell wine to people over 18.
+Jeg er fyldt 18 år ==> I am 18 or over
+Jeg har læst og accepterer ==> I have read and accept the
+handelsbetingelserne ==> terms and conditions
+Læs, hvordan vi passer på dine oplysninger, i vores ==> Read how we look after your information in our
+privatlivspolitik ==> privacy policy
+I alt ==> Total
+Levering hertil koster ==> Delivery here costs
+(zone 1: Amager og Christianshavn). ==> (zone 1: Amager and Christianshavn).
+(zone 2: Dragør og resten af København). ==> (zone 2: Dragør and the rest of Copenhagen).
+(zone 3: uden for København). ==> (zone 3: outside Copenhagen).
+Prisen for levering kommer, når du har skrevet postnummeret. ==> The delivery price appears once you have entered the postcode.
+Afhentning i butikken er gratis. Du ser den samlede pris, før du betaler. ==> Pickup in the shop is free. You see the total price before you pay.
+Til bisættelse ==> For the funeral
+Til bisættelsen ==> For the funeral
+(vælg dag og tidspunkt) ==> (choose a day and time)
+(vælg dag og tidsrum) ==> (choose a day and time slot)
+(vælg dag) ==> (choose a day)
+i butikken (vælg dag) ==> in the shop (choose a day)
+Betal med MobilePay ==> Pay with MobilePay
+Færdiggør køb ==> Complete purchase
+Vi får ikke dine kortoplysninger. Betalingen sker hos MobilePay. ==> We don't receive your card details. The payment takes place with MobilePay.
+Betalingen er ikke gennemført. Tryk på "Betal med MobilePay" for at prøve igen. ==> The payment was not completed. Tap "Pay with MobilePay" to try again.
+Betalingen blev afvist, og du er ikke blevet trukket. Prøv igen, eller ring til os på ==> The payment was declined and you have not been charged. Try again, or call us on
+Udfyld dette felt ==> Please fill in this field
+Sæt flueben for at acceptere handelsbetingelserne ==> Tick the box to accept the terms and conditions
+Sæt flueben for at bekræfte, at du er fyldt 18 år ==> Tick the box to confirm that you are 18 or over
+Vælg hvor buketten skal hen ==> Choose where the bouquet is going
+Vælg tidspunktet for bisættelsen ==> Choose the time of the funeral
+Vælg et tidsrum ==> Choose a time slot
+Vælg hvad vi skal gøre, hvis ingen åbner døren ==> Choose what we should do if nobody answers the door
+Vælg en dag i kalenderen ==> Choose a day in the calendar
+Skriv en rigtig e-mail, fx navn@mail.dk ==> Enter a valid email, e.g. name@mail.dk
+Skriv et postnummer med 4 cifre ==> Enter a 4-digit postcode
+Dagen er desværre blevet fuldt booket. Vælg en anden dag, eller ring til os. ==> Sorry, that day is now fully booked. Choose another day, or call us.
+# ---------- payment (prototype) and confirmation
+Godkend betalingen i MobilePay ==> Approve the payment in MobilePay
+I den rigtige version åbner MobilePay nu, og du godkender betalingen i appen. Her kan du prøve, hvad der sker bagefter. ==> In the real version MobilePay opens now and you approve the payment in the app. Here you can try what happens afterwards.
+Beløb ==> Amount
+Godkend betaling ==> Approve payment
+Afvis betaling ==> Decline payment
+Luk uden at betale ==> Close without paying
+Tak for din bestilling! ==> Thank you for your order!
+Tak for din bestilling ==> Thank you for your order
+Betalingen er godkendt, og vi har sendt en bekræftelse til ==> The payment is approved, and we have sent a confirmation to
+Dit ordrenummer er ==> Your order number is
+Prototype: Der bliver ikke sendt en mail. Ordren kan ses på admin-siden. ==> Prototype: No email is sent. The order can be seen on the admin page.
+Det har du bestilt ==> What you ordered
+I alt, betalt med MobilePay ==> Total, paid with MobilePay
+Har du spørgsmål til din bestilling, så ring til os på ==> If you have questions about your order, call us on
+. Husk dit ordrenummer. ==> . Please have your order number ready.
+Til forsiden ==> To the home page
+Udskriv ==> Print
+# ---------- wedding chat
+Book en snak om jeres bryllup ==> Book a chat about your wedding
+Book en snak om jeres bryllup, så ringer vi og hjælper med resten af blomsterne. ==> Book a chat about your wedding, and we'll call you and help with the rest of the flowers.
+Book en snak, så hjælper vi med resten. ==> Book a chat and we'll help with the rest.
+Skal I bruge flere blomster til brylluppet? ==> Do you need more flowers for the wedding?
+Vil I tale med os først? ==> Would you like to talk to us first?
+Skriv jeres navne, telefonnummer og datoen for brylluppet… ==> Enter your names, phone number and the wedding date, and we'll call you. Together we'll find flowers, colours and a price that suit you. There is no obligation.
+Vi aftaler blomster, farver og pris sammen med jer. ==> We agree on flowers, colours and price together with you.
+Jeres navne ==> Your names
+Telefonnummer ==> Phone number
+Dato for brylluppet ==> Wedding date
+Skriv datoen for brylluppet ==> Enter the wedding date
+Skriv gerne til os, før vi ringer (valgfri) ==> Feel free to write to us before we call (optional)
+fx farver, kjolen, stemningen og hvor mange buketter I skal bruge ==> e.g. colours, the dress, the mood and how many bouquets you need
+Send mig en sms, før I ringer ==> Text me before you call
+Send ==> Send
+I kan også ringe til os på ==> You can also call us on
+Vi bruger kun jeres oplysninger til at kontakte jer om brylluppet. Læs mere i vores ==> We only use your information to contact you about the wedding. Read more in our
+Prototype: beskeden bliver ikke sendt endnu. ==> Prototype: the message is not sent yet.
+# ---------- FAQ
+Svar om levering, betaling og afhentning. Fandt du ikke svaret, så ring til os på ==> Answers about delivery, payment and pickup. If you don't find the answer, call us on
+Fandt du ikke svaret? Ring til os på ==> Didn't find the answer? Call us on
+Hvornår kan I levere? ==> When can you deliver?
+Tidligst dagen efter, du har bestilt. Du vælger selv tidsrummet: ==> At the earliest the day after you order. You choose the time slot:
+. Prisen for levering ser du i kassen, når du har skrevet adressen. ==> . You'll see the delivery price at checkout once you've entered the address.
+Kan jeg få leveret blomster samme dag? ==> Can I get flowers delivered the same day?
+Ikke når du bestiller her på siden, for vi binder buketten frisk til dagen. Har du travlt, så ring til os på ==> Not when you order here on the site, because we make the bouquet fresh for the day. If you are in a hurry, call us on
+Hvad koster det at få leveret blomster? ==> How much does flower delivery cost?
+Det afhænger af, hvor buketten skal hen. Når du har skrevet postnummeret i kassen, ser du prisen for levering og den samlede pris, før du betaler. ==> It depends on where the bouquet is going. Once you have entered the postcode at checkout, you will see the delivery price and the total price before you pay.
+Hvad sker der, hvis modtageren ikke er hjemme? ==> What happens if the recipient is not at home?
+Vi ringer altid på først. Når du bestiller, vælger du… ==> We always ring the bell first. When you order, you choose whether we should leave the bouquet safely by the door or take it back to the shop, where it can be picked up.
+Hvorfor skal I bruge modtagerens telefonnummer? ==> Why do you need the recipient's phone number?
+Kan jeg hente buketten i butikken? ==> Can I pick up the bouquet in the shop?
+Ja. Vælg Afhentning i kassen og den dag, du vil hente den… ==> Yes. Choose Pickup at checkout and the day you want to collect it. You'll find us at Holmbladsgade 11, 2300 København S. We are open Monday-Friday 9:30-18:30, Saturday 10:00-18:00 and Sunday 10:00-17:00.
+Hvordan betaler jeg? ==> How do I pay?
+Med MobilePay. Når du trykker på Betal… ==> With MobilePay. When you tap Pay, MobilePay opens and you approve the payment in the app. You don't need to create an account with us. If you are a business and want an invoice, call us.
+Kan jeg skrive et kort til buketten? ==> Can I write a card for the bouquet?
+Ja. I kassen kan du skrive en hilsen på op til 200 tegn… ==> Yes. At checkout you can write a message of up to 200 characters. You choose whether your name goes on the card. If you want the message written by hand, choose a handwritten card under
+Kan jeg give vin med buketten? ==> Can I add wine to the bouquet?
+Ja. Under ==> Yes. Under
+vælger du mellem tre prisniveauer… ==> you choose between three price levels and then red, white, sparkling or rosé. The wine is delivered together with the bouquet. We only sell wine to people over 18.
+Kan jeg bestille blomster til en begravelse? ==> Can I order flowers for a funeral?
+finder du bårebuketter, hjerter og gravdekorationer… ==> you will find funeral bouquets, hearts and grave arrangements. We can deliver to the church, the chapel or the home. Feel free to call if you would like help choosing.
+Følger vasen med? ==> Is the vase included?
+Nej. Vaserne på billederne er kun med for at vise buketten… ==> No. The vases in the pictures are only there to show the bouquet, and they are not included. The bouquet is delivered without a vase. This is also noted on the bouquets photographed in a vase.
+Hvordan holder blomsterne sig længst? ==> How do the flowers last longest?
+Vælg dagen i kassen, og hent buketten på Holmbladsgade 11… ==> Choose the day at checkout, and pick up the bouquet at Holmbladsgade 11. We are open Monday-Friday 9:30-18:30, Saturday 10:00-18:00 and Sunday 10:00-17:00.
+Vi har åbent mandag-fredag 9:30-18:30, lørdag 10:00-18:00 og søndag 10:00-17:00. Bestil senest dagen før. Skal det gå hurtigere, så ring til os på ==> We are open Monday-Friday 9:30-18:30, Saturday 10:00-18:00 and Sunday 10:00-17:00. Order by the day before. If you need it sooner, call us on
+. Skal det gå hurtigere, så ring til os, så ser vi, om vi kan nå det. ==> . If you need it sooner, call us and we'll see if we can make it.
+Bestil i dag, så leverer vi tidligst i morgen. ==> Order today and we can deliver tomorrow at the earliest.
+Vi ringer altid på først og prøver at give den personligt… ==> We always ring the bell first and try to hand it over in person. If nobody answers, we leave the bouquet safely by the entrance.
+# ---------- terms and conditions
+Handelsbetingelser ==> Terms and conditions
+Udkast. Gul tekst skal udfyldes eller besluttes af butikken… ==> Draft. Yellow text must be filled in or decided by the shop. Have a lawyer or accountant read it through before the site goes live.
+Senest opdateret 30. december 2026. ==> Last updated 30 December 2026. This is a translation. If the English and Danish versions differ, the Danish version applies.
+1. Hvem er vi ==> 1. Who we are
+Telefon: ==> Phone:
+E-mail: ==> Email:
+. E-mail: ==> . Email:
+. CVR-nr.: 20795700 ==> . CVR no.: 20795700
+CVR-nr.: 20795700 ==> CVR no.: 20795700
+tilføjes ==> to be added
+beløb tilføjes ==> amount to be added
+2. Sådan bestiller du ==> 2. How to order
+Du kan bestille uden at oprette en konto… ==> You can order without creating an account. The agreement is made when you have approved the payment in MobilePay. You will receive an order confirmation by email. Check that the details are correct, and call us if there is a mistake.
+3. Priser ==> 3. Prices
+Alle priser er i danske kroner og med 25 % moms. Levering koster: ==> All prices are in Danish kroner and include 25% VAT. Delivery costs:
+4. Betaling ==> 4. Payment
+Du betaler med MobilePay. Når du godkender betalingen… ==> You pay with MobilePay. When you approve the payment, the amount is reserved in your account. The money is only taken when the bouquet is sent out or is ready to be picked up. We never see your card details.
+5. Levering ==> 5. Delivery
+Vi ringer altid på. Hvis ingen åbner, gør vi det, du har valgt… ==> We always ring the bell. If nobody answers, we do what you have chosen: we leave the bouquet safely by the door, or we take it back to the shop, where it can be picked up. Once the bouquet has been left by the door, it is the recipient's responsibility.
+Er adressen eller modtagerens telefonnummer forkert eller ukendt… ==> If the address or the recipient's phone number is wrong or unknown, we cannot promise that the delivery will succeed. A new delivery costs
+6. Afhentning ==> 6. Pickup
+Du henter buketten i butikken på den dag, du har valgt… ==> You pick up the bouquet in the shop on the day you have chosen, during our opening hours: Monday-Friday 9:30-18:30, Saturday 10:00-18:00 and Sunday 10:00-17:00.
+7. Om blomsterne ==> 7. About the flowers
+Alle buketter bliver bundet i hånden. Billederne viser eksempler… ==> All bouquets are made by hand. The pictures show examples. Flowers change with the seasons, so your bouquet may look a little different. If we are missing a flower, we use another one in the same colour and style and of at least the same value.
+8. Fortrydelsesret ==> 8. Right of withdrawal
+Der er ikke fortrydelsesret på friske blomster… ==> There is no right of withdrawal on fresh flowers, because they quickly perish. Nor is there a right of withdrawal on items made to your wishes, e.g. a card with your message or a ribbon with text (Danish Consumer Contracts Act, section 18(2)(3) and (4)).
+For vin har du 14 dages fortrydelsesret… ==> For wine you have a 14-day right of withdrawal from the day the wine is delivered, if the bottle has not been opened.
+Hvordan vin returneres, og hvem der betaler for det, skal besluttes. ==> How wine is returned, and who pays for it, still needs to be decided.
+9. Afbestilling og ændringer ==> 9. Cancellations and changes
+Forslag: Du kan afbestille eller ændre din bestilling gratis… ==> Suggestion: You can cancel or change your order free of charge by calling us no later than 18:00 the day before. After that the flowers have been bought in, and we cannot refund the money.
+10. Hvis der er noget galt ==> 10. If something is wrong
+Er du eller modtageren ikke tilfreds med buketten… ==> If you or the recipient are not happy with the bouquet, contact us the same day, preferably with a photo. Then we'll find a solution, e.g. a new bouquet or your money back. You always have the right to complain under the Danish Sale of Goods Act.
+11. Vin ==> 11. Wine
+12. Dine oplysninger ==> 12. Your information
+13. Klager ==> 13. Complaints
+Har du en klage, så kontakt os først… ==> If you have a complaint, please contact us first. If we cannot find a solution together, you can complain to Nævnenes Hus (the Danish Board of Appeal), Toldboden 2, 8800 Viborg,
+På dage med mange bestillinger, fx Mors dag… ==> On days with many orders, e.g. Mother's Day, we may stop taking more orders. The calendar then says "Full".
+# ---------- privacy policy
+Privatlivspolitik ==> Privacy policy
+Her kan du læse, hvilke oplysninger vi gemmer… ==> Here you can read what information we keep, why, and for how long. In short: we only use your information to make, deliver and take payment for your bouquet. We never sell it, and we don't send advertising.
+1. Hvem har ansvaret for dine oplysninger ==> 1. Who is responsible for your information
+2. Hvilke oplysninger vi gemmer ==> 2. What information we keep
+Om dig: ==> About you:
+navn, e-mail og telefonnummer. ==> name, email and phone number.
+Om modtageren: ==> About the recipient:
+navn, adresse, telefonnummer og evt. navnet på dørklokken. ==> name, address, phone number and, if given, the name on the doorbell.
+Ved en bisættelse: ==> For a funeral:
+afdødes navn, kirke eller kapel og tidspunktet. ==> the name of the deceased, the church or chapel and the time.
+Bestilling ==> Order
+teksten på kortet og på sørgebåndet. ==> the text on the card and on the funeral ribbon.
+Ved bryllup: ==> For weddings:
+jeres navne, telefonnummer, bryllupsdato og jeres besked. ==> your names, phone number, wedding date and your message.
+3. Hvorfor vi gemmer dem ==> 3. Why we keep it
+For at kunne binde, levere og tage betaling… ==> So we can make, deliver and take payment for your order and send you a confirmation. This is necessary to fulfil our agreement with you (GDPR Article 6(1)(b)).
+Modtagerens oplysninger bruger vi kun til at levere buketten… ==> We only use the recipient's information to deliver the bouquet. This is our legitimate interest (point f).
+Oplysninger fra bryllupsformularen bruger vi kun… ==> We only use information from the wedding form to contact you about the wedding (point b).
+Fakturaer skal vi gemme efter bogføringsloven (litra c). ==> We must keep invoices under the Danish Bookkeeping Act (point c).
+4. Hvem får dine oplysninger ==> 4. Who receives your information
+MobilePay, som står for betalingen. ==> MobilePay, which handles the payment.
+Det firma, der driver vores hjemmeside og database og sender vores e-mails (Cloudflare)… ==> The company that runs our website and database and sends our emails (Cloudflare). They may only use the information on our behalf.
+Den, der kører buketten ud, ser modtagerens navn, adresse og telefonnummer. ==> The person delivering the bouquet sees the recipient's name, address and phone number.
+Vi sælger aldrig dine oplysninger og giver dem ikke videre til reklame. ==> We never sell your information or pass it on for advertising.
+5. Hvor længe vi gemmer dem ==> 5. How long we keep it
+Ordrer og fakturaer: ==> Orders and invoices:
+5 år fra udgangen af det regnskabsår, de hører til. Det kræver bogføringsloven. ==> 5 years from the end of the financial year they belong to. This is required by the Danish Bookkeeping Act.
+Modtagerens navn, adresse og telefonnummer og teksten på kort og bånd: ==> The recipient's name, address and phone number, and the text on cards and ribbons:
+slettes 12 måneder efter leveringen. ==> deleted 12 months after delivery.
+Bryllupsforespørgsler: ==> Wedding enquiries:
+slettes 12 måneder efter brylluppet, eller tidligere, hvis I ikke bestiller hos os. ==> deleted 12 months after the wedding, or earlier if you don't order from us.
+6. Dine rettigheder ==> 6. Your rights
+Du har ret til at se de oplysninger, vi har om dig… ==> You have the right to see the information we hold about you and to have it corrected or deleted. You can also object or ask us to restrict how we use it, and you can have your information handed over to you. Call or write to us. Information that the Bookkeeping Act requires us to keep can only be deleted once that period has passed.
+7. Klage ==> 7. Complaints
+Er du utilfreds med, hvordan vi bruger dine oplysninger… ==> If you are unhappy with how we use your information, please contact us first. Then we'll find a solution together.
+8. Cookies ==> 8. Cookies
+Vi bruger ikke cookies til statistik eller reklame… ==> We don't use cookies for statistics or advertising. The site only saves your basket in your own browser so it doesn't disappear if you close the page. The map of the shop comes from Google Maps and is only loaded when you tap "Show map". That's why we don't ask for permission to use cookies.
+# ---------- live site: messages when something goes wrong
+Noget gik galt, og bestillingen er ikke sendt. ==> Something went wrong, and the order has not been sent.
+Prøv igen, eller ring til os på ==> Try again, or call us on
+Ingen forbindelse. Tjek internettet, og prøv igen. ==> No connection. Check your internet and try again.
+Noget gik galt med betalingen. Ring til os på ==> Something went wrong with the payment. Call us on
+Beskeden blev ikke sendt. Prøv igen, eller ring til os på ==> The message was not sent. Try again, or call us on
+# ---------- server messages (not in the page)
+Ugyldige data. ==> Something in the form is not right.
+Beskeden er for lang. ==> The message is too long.
+Tjek telefonnummeret. ==> Please check the phone number.
+Vi kan tidligst levere i morgen. Vælg en anden dag. ==> We can deliver tomorrow at the earliest. Choose another day.
+Tjek e-mailadressen. ==> Please check the email address.
+Kurven er tom. ==> Your basket is empty.
+Ugyldigt antal. ==> The quantity is not valid.
+Sørgebånd kan kun vælges til bårebuketter. ==> A funeral ribbon can only be added to funeral flowers.
+Vælg en type. ==> Please choose a type.
+En vare findes ikke længere. Tjek kurven. ==> An item is no longer available. Please check your basket.
+Skriv et postnummer med 4 cifre. ==> Enter a 4-digit postcode.
+Vi kender ikke postnummeret. Tjek, at det er rigtigt. ==> We don't recognise the postcode. Please check that it is correct.
+Vælg hvad vi skal gøre, hvis ingen åbner døren. ==> Choose what we should do if nobody answers the door.
+Vælg et tidsrum. ==> Choose a time slot.
+Vælg tidspunktet for bisættelsen. ==> Choose the time of the funeral.
+Vælg en dato frem i tiden. ==> Choose a date in the future.
+Skriv datoen for brylluppet. ==> Enter the wedding date.
