@@ -27,9 +27,9 @@ Kopiér filen til `referat-AAAA-MM-DD.md` og udfyld den samme dag som interviewe
 
 | Hvad | Værdi | Kilde (sagt / set på papir) |
 | --- | --- | --- |
-| Ordrer pr. uge fra Euroflorist | | |
+| Ordrer pr. uge fra portalen | | |
 | Ordrer pr. uge over telefonen | | |
-| Euroflorists andel pr. ordre | | |
+| Portalens andel pr. ordre | | |
 | Leveringer på en travl dag | | |
 
 ## Antagelser fra [kendte-indsigter.md](kendte-indsigter.md)

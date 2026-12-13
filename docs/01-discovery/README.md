@@ -6,7 +6,7 @@ Formålet med fasen er at forstå butikken, før vi bygger mere: hvilke probleme
 
 - **Semistruktureret interview** med ejeren af Blomsterhuset (og gerne den, der kører ud), ca. 60-90 minutter i butikken.
 - **Observation** af en almindelig morgen og, hvis muligt, en travl dag op til en højtid.
-- **Tal fra butikken**, hvis de findes: antal ordrer pr. måned fra Euroflorist, telefon og disk, og hvad Euroflorist trækker pr. ordre.
+- **Tal fra butikken**, hvis de findes: antal ordrer pr. måned fra portalen, telefon og disk, og hvad portalen trækker pr. ordre.
 
 ## Dokumenter
 
@@ -22,4 +22,4 @@ Interviewguiden er klar. Interviewet er ikke holdt endnu. Indtil da bygger proje
 
 ## Leverance
 
-Et referat pr. interview (`referat-AAAA-MM-DD.md`) og en opdateret liste over antagelser, hvor hver antagelse er markeret som bekræftet, afkræftet eller åben. Strategien i fase 2 opdateres bagefter.
+Et referat pr. interview (`referat-AAAA-MM-DD.md`) og en opdateret liste over antagelser, hvor hver antagelse er markeret som bekræftet, afkræftet eller åben. Referaterne og butikkens tal gemmes privat og kommer ikke på GitHub. I repoet kommer kun listen over antagelser, uden interne oplysninger. Strategien i fase 2 opdateres bagefter.

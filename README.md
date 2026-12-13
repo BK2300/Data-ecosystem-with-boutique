@@ -1,5 +1,7 @@
 # Blomsterhuset: a data ecosystem for a local flower shop
 
+> **Public snapshot, December 2026.** The project continues in a private repository. Left out here: the shop's internal notes, the built pages and the product photos (borrowed until the shop's own photos are ready). The live site is [blomsterhusetkbh.dk](https://blomsterhusetkbh.dk).
+
 Blomsterhuset is a family-run flower shop on Holmbladsgade, Amagerbro, Copenhagen, open for more than 28 years. Most of its online orders arrive through a flower portal that takes a share of every order and owns the customer relationship.
 
 **Goal:** give the shop its own direct sales channel and, step by step, the data to run the business better. Customers find and order from Blomsterhuset itself, the shop keeps the margin, and every order becomes data the shop owns.

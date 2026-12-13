@@ -4,7 +4,7 @@
 
 ## Objective
 
-When someone in Copenhagen looks for flowers, Blomsterhuset should be one of the first shops they see, and ordering directly from the shop should be easier than going through a portal. Success means more direct orders and fewer orders through Euroflorist (see [01-business-case.md](01-business-case.md)).
+When someone in Copenhagen looks for flowers, Blomsterhuset should be one of the first shops they see, and ordering directly from the shop should be easier than going through a portal. Success means more direct orders and fewer orders through the portal (see [01-business-case.md](01-business-case.md)).
 
 ## How Google decides
 
@@ -69,7 +69,7 @@ The cheapest new direct customer is one the shop already serves.
 - **At the counter:** a small sign with the QR code, and a line for the phone ("Du kan også bestille på blomsterhusetkbh.dk").
 - **Business customers:** a short email with the new site and the invoice option.
 
-Before any of this is used on portal orders, read the Euroflorist partner agreement: it may limit marketing to customers who ordered through the portal (risk in the business case, interview question 8).
+Customers who ordered through the portal are the portal's customers. The messages above go only to people who have ordered from the shop directly or in the shop.
 
 ### 5. Reviews and directories
 

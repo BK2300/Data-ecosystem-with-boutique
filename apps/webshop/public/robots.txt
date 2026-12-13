@@ -1,8 +1,0 @@
-# Blomsterhuset, https://blomsterhusetkbh.dk
-User-agent: *
-Disallow: /api/
-Disallow: /admin
-Disallow: /kasse
-Disallow: /tak
-
-Sitemap: https://blomsterhusetkbh.dk/sitemap.xml

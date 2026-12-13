@@ -24,10 +24,10 @@ Spørg åbent, lyt mest, og bed om eksempler ("hvornår skete det sidst?"). Spø
 
 Hav tegningen af en portal-ordre i dag med på print ([BP-01](../03-architecture/bpmn/bp-01-portal-order-as-is.svg)). Gå den igennem sammen efter spørgsmål 7, og ret den med det samme, hvor den er forkert.
 
-5. Hvor kommer ordrerne fra i dag? Euroflorist, telefon, kunder i butikken, virksomheder, andre?
+5. Hvor kommer ordrerne fra i dag? Blomsterportalen, telefon, kunder i butikken, virksomheder, andre?
 6. Cirka hvor mange ordrer får I om ugen fra hver af dem? Og på en travl dag?
-7. Hvordan får I en ordre fra Euroflorist? Hvor hurtigt skal I svare, og hvad sker der, hvis I ikke kan?
-8. Hvad trækker Euroflorist pr. ordre, og er der andre gebyrer? *Har I en kontrakt, vi må læse? Står der noget om at tage kunderne med over til jeres egen side?*
+7. Hvordan får I en ordre fra portalen? Hvor hurtigt skal I svare, og hvad sker der, hvis I ikke kan?
+8. Hvad trækker portalen pr. ordre, og er der andre gebyrer? *Har I en kontrakt, vi må læse? Står der noget om at tage kunderne med over til jeres egen side?*
 9. Hvad går oftest galt med en ordre? Forkert adresse, forkert telefonnummer, ingen hjemme, forkert dag?
 10. Hvordan tager I imod bestillinger over telefonen i dag? Skrives de ned et sted?
 

@@ -11,7 +11,6 @@ Planned launch: around 30 December 2026. Tick each line in a pull request or a c
 - [ ] Shop email address decided and written into the terms and privacy policy (today they say "tilføjes")
 - [x] Cancellation rule decided and written into the terms (A27)
 - [ ] Open points in the terms decided: return of wine, the amount marked "beløb tilføjes"
-- [x] Euroflorist agreement: the shop decided it does not need to be read before launch (A28)
 
 **In the code** (`apps/webshop/site/template.html`, then build)
 - [ ] Remove the prototype banner ("Denne side er en prototype og modtager ikke ordrer endnu."). **Only when Baki says the final version is ready**

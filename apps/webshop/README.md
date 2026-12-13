@@ -8,7 +8,7 @@ The shop at blomsterhusetkbh.dk: one Cloudflare Worker that serves the shop page
 | --- | --- | --- |
 | `site/template.html` | **The master shop page**: HTML, CSS, JavaScript, products, prices, texts | Yes |
 | `site/i18n/en.txt` | English texts (`Danish ==> English`, one per line) | Yes |
-| `site/images/`, `site/fonts/` | Photos (JPEG) and the Jost font (SIL Open Font License). Some photos are placeholders used with permission until the shop's own photos replace them; do not reuse them elsewhere | Yes |
+| `site/images/`, `site/fonts/` | Photos (JPEG) and the Jost font (SIL Open Font License). The photos are not in this public snapshot | Yes |
 | `src/worker.js`, `src/receipt.js` | The server: API, admin login, receipts, nightly clean-up | Yes |
 | `migrations/` | Database tables, one numbered SQL file per change | Add new files only |
 | `scripts/` | Build, preview, share picture, translations, local server | Yes |

@@ -4,7 +4,7 @@
 
 ## Problem
 
-Blomsterhuset gets most of its online orders through Euroflorist (A5). The portal keeps a large share of each order, about 30 % according to the owner's family (A6), and it owns the customer: the customer remembers Euroflorist, not the shop, and orders again through the portal. Orders also arrive with wrong delivery details (A7) and must be confirmed at once or they go to another florist (A8), which adds stress on busy days.
+Blomsterhuset gets most of its online orders through a large flower portal (A5). The portal keeps a large share of each order, about 30 % according to the owner's family (A6), and it owns the customer: the customer remembers the portal, not the shop, and orders again through the portal. Orders also arrive with wrong delivery details (A7) and must be confirmed at once or they go to another florist (A8), which adds stress on busy days.
 
 In short: the shop does the work, the portal keeps the customer and a large part of the margin.
 

@@ -22,7 +22,7 @@ The webshop at **blomsterhusetkbh.dk**: what is built, how it is deployed, teste
 - Today's work list with status per order (new, made, out, delivered or picked up).
 - All orders with search and filters; order details; refund; send the receipt again.
 - Driving list per day; daily delivery limits with days that can be closed; wedding requests.
-- Order sheet to print, laid out like the Euroflorist sheet the shop knows, with two slips at the bottom that go with the bouquet. It is also the shop's copy of the invoice: numbering per year, CVR and VAT, and a "printed" mark. Print from the order or from the invoice list. It always fits one A4 page: long texts make the text slightly smaller, and if an order has too many lines the last ones are left out with a note to see the order in the admin.
+- Order sheet to print, laid out like the portal's order sheet the shop knows, with two slips at the bottom that go with the bouquet. It is also the shop's copy of the invoice: numbering per year, CVR and VAT, and a "printed" mark. Print from the order or from the invoice list. It always fits one A4 page: long texts make the text slightly smaller, and if an order has too many lines the last ones are left out with a note to see the order in the admin.
 
 **Behind the scenes**
 - Prices and limits checked on the server; admin login with a signed cookie and lockout after failed attempts.

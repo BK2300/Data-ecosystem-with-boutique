@@ -17,3 +17,4 @@ Discovery is written in Danish because the interview is held in Danish with the 
 - **Decisions are recorded once** as architecture decision records in [03-architecture/adr](03-architecture/adr): the context, the decision and what it costs.
 - **The code is the source of truth for how the shop works.** The documents explain why; the [webshop README](../apps/webshop/README.md) explains how to build and change it.
 - Sources are listed at the end of each document.
+- **The shop's internal notes stay private.** Interview minutes, the shop's own figures and details about its partners are kept outside this repository. The documents here use assumptions and neutral names, such as "the portal".

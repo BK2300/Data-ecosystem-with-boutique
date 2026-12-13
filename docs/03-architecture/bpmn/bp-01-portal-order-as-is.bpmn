@@ -3,7 +3,7 @@
   <bpmn:collaboration id="Collaboration_bp-01-portal-order-as-is">
     <bpmn:documentation>How an order from the flower portal is handled today, as understood before the discovery interview. Sources: A3, A5-A8, A13, A15, A21.</bpmn:documentation>
     <bpmn:participant id="P_cust" name="Customer" />
-    <bpmn:participant id="P_portal" name="Flower portal (Euroflorist)" processRef="Process_P_portal" />
+    <bpmn:participant id="P_portal" name="Flower portal" processRef="Process_P_portal" />
     <bpmn:participant id="P_shop" name="Blomsterhuset" processRef="Process_P_shop" />
     <bpmn:participant id="P_rec" name="Recipient" />
     <bpmn:messageFlow id="M_P_cust_p_start" name="Order and payment" sourceRef="P_cust" targetRef="p_start" />
@@ -19,7 +19,7 @@
     <bpmn:textAnnotation id="n4"><bpmn:text>How is this done today? (interview question 9)</bpmn:text></bpmn:textAnnotation>
     <bpmn:association id="n4_a" associationDirection="None" sourceRef="n4" targetRef="s_fix" />
   </bpmn:collaboration>
-  <bpmn:process id="Process_P_portal" name="Flower portal (Euroflorist)" isExecutable="false">
+  <bpmn:process id="Process_P_portal" name="Flower portal" isExecutable="false">
     <bpmn:startEvent id="p_start" name="Order placed on the portal">
       <bpmn:outgoing>F_p_start_p_pay</bpmn:outgoing>
       <bpmn:messageEventDefinition id="p_start_def" />
