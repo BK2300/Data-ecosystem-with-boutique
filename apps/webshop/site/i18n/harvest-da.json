@@ -1,0 +1,5037 @@
+[
+{
+"k": "T",
+"t": "Admin | Blomsterhuset",
+"h": "#/admin"
+},
+{
+"k": "T",
+"t": "Allehelgen | Blomsterhuset",
+"h": "#/allehelgen"
+},
+{
+"k": "T",
+"t": "Blomsterhuset | Buketter fra Holmbladsgade, Amagerbro",
+"h": "#/"
+},
+{
+"k": "T",
+"t": "Book en snak om jeres bryllup | Blomsterhuset",
+"h": "#/bryllup-snak"
+},
+{
+"k": "T",
+"t": "Bordeaux og blå | Blomsterhuset",
+"h": "#/p/1"
+},
+{
+"k": "T",
+"t": "Brudebuket, bordeaux og blå | Blomsterhuset",
+"h": "#/p/9"
+},
+{
+"k": "T",
+"t": "Brudebuket, hvid | Blomsterhuset",
+"h": "#/p/6"
+},
+{
+"k": "T",
+"t": "Brudebuket, rød og hvid | Blomsterhuset",
+"h": "#/p/5"
+},
+{
+"k": "T",
+"t": "Brudebuket, vinterhvid | Blomsterhuset",
+"h": "#/p/17"
+},
+{
+"k": "T",
+"t": "Brudepigebuket | Blomsterhuset",
+"h": "#/p/7"
+},
+{
+"k": "T",
+"t": "Bryllup | Blomsterhuset",
+"h": "#/bryllup"
+},
+{
+"k": "T",
+"t": "Buketter til den nye baby | Blomsterhuset",
+"h": "#/ny-baby"
+},
+{
+"k": "T",
+"t": "Buketter under 350 kr. | Blomsterhuset",
+"h": "#/under-350"
+},
+{
+"k": "T",
+"t": "Buketter | Blomsterhuset",
+"h": "#/buketter"
+},
+{
+"k": "T",
+"t": "Bårebuket, rosa og hvid | Blomsterhuset",
+"h": "#/p/8"
+},
+{
+"k": "T",
+"t": "Bårebuketter | Blomsterhuset",
+"h": "#/baare"
+},
+{
+"k": "T",
+"t": "Efterårsbuketter | Blomsterhuset",
+"h": "#/efteraar"
+},
+{
+"k": "T",
+"t": "Erhverv | Blomsterhuset",
+"h": "#/erhverv"
+},
+{
+"k": "T",
+"t": "Forårsbuketter | Blomsterhuset",
+"h": "#/foraar"
+},
+{
+"k": "T",
+"t": "Fødselsdagsbuket med flag | Blomsterhuset",
+"h": "#/p/10"
+},
+{
+"k": "T",
+"t": "Fødselsdagsbuketter | Blomsterhuset",
+"h": "#/foedselsdag"
+},
+{
+"k": "T",
+"t": "Gaver og kort | Blomsterhuset",
+"h": "#/gaver"
+},
+{
+"k": "T",
+"t": "God bedring-buketter | Blomsterhuset",
+"h": "#/god-bedring"
+},
+{
+"k": "T",
+"t": "Gravdekoration med gran | Blomsterhuset",
+"h": "#/p/13"
+},
+{
+"k": "T",
+"t": "Handelsbetingelser | Blomsterhuset",
+"h": "#/handelsbetingelser"
+},
+{
+"k": "T",
+"t": "Hjerte af hvide roser | Blomsterhuset",
+"h": "#/p/18"
+},
+{
+"k": "T",
+"t": "Hjerte af mos | Blomsterhuset",
+"h": "#/p/12"
+},
+{
+"k": "T",
+"t": "Hvid morgen | Blomsterhuset",
+"h": "#/p/2"
+},
+{
+"k": "T",
+"t": "Hvide tulipaner og roser | Blomsterhuset",
+"h": "#/p/21"
+},
+{
+"k": "T",
+"t": "Højtider | Blomsterhuset",
+"h": "#/hojtider"
+},
+{
+"k": "T",
+"t": "Jul og nytår | Blomsterhuset",
+"h": "#/jul"
+},
+{
+"k": "T",
+"t": "Kaskadebuket, røde roser | Blomsterhuset",
+"h": "#/p/11"
+},
+{
+"k": "T",
+"t": "Konfirmation | Blomsterhuset",
+"h": "#/konfirmation"
+},
+{
+"k": "T",
+"t": "Kurv og kasse | Blomsterhuset",
+"h": "#/kasse"
+},
+{
+"k": "T",
+"t": "Kvindernes kampdag | Blomsterhuset",
+"h": "#/kvindernes-kampdag"
+},
+{
+"k": "T",
+"t": "Kærlighedsbuket, rød og hvid | Blomsterhuset",
+"h": "#/p/3"
+},
+{
+"k": "T",
+"t": "Kærlighedsbuketter | Blomsterhuset",
+"h": "#/kaerlighed"
+},
+{
+"k": "T",
+"t": "Lilla og creme | Blomsterhuset",
+"h": "#/p/16"
+},
+{
+"k": "T",
+"t": "Mest populære buketter | Blomsterhuset",
+"h": "#/populaere"
+},
+{
+"k": "T",
+"t": "Mors dag | Blomsterhuset",
+"h": "#/mors-dag"
+},
+{
+"k": "T",
+"t": "Ofte stillede spørgsmål | Blomsterhuset",
+"h": "#/faq"
+},
+{
+"k": "T",
+"t": "Om os | Blomsterhuset",
+"h": "#/om"
+},
+{
+"k": "T",
+"t": "Orange solskin | Blomsterhuset",
+"h": "#/p/20"
+},
+{
+"k": "T",
+"t": "Orkidé og kogler | Blomsterhuset",
+"h": "#/p/15"
+},
+{
+"k": "T",
+"t": "Pastel | Blomsterhuset",
+"h": "#/p/22"
+},
+{
+"k": "T",
+"t": "Privatlivspolitik | Blomsterhuset",
+"h": "#/privatliv"
+},
+{
+"k": "T",
+"t": "Påske | Blomsterhuset",
+"h": "#/paaske"
+},
+{
+"k": "T",
+"t": "Rosa fest | Blomsterhuset",
+"h": "#/p/14"
+},
+{
+"k": "T",
+"t": "Roser og liljer | Blomsterhuset",
+"h": "#/p/4"
+},
+{
+"k": "T",
+"t": "Røde roser og anemoner | Blomsterhuset",
+"h": "#/p/19"
+},
+{
+"k": "T",
+"t": "Sommerbuketter | Blomsterhuset",
+"h": "#/sommer"
+},
+{
+"k": "T",
+"t": "Studenter | Blomsterhuset",
+"h": "#/studenter"
+},
+{
+"k": "T",
+"t": "Sæson | Blomsterhuset",
+"h": "#/saeson"
+},
+{
+"k": "T",
+"t": "Tak for din bestilling | Blomsterhuset",
+"h": "#/tak"
+},
+{
+"k": "T",
+"t": "Tillykke-buketter | Blomsterhuset",
+"h": "#/tillykke"
+},
+{
+"k": "T",
+"t": "Valentinsdag | Blomsterhuset",
+"h": "#/valentinsdag"
+},
+{
+"k": "T",
+"t": "Vinterbuketter | Blomsterhuset",
+"h": "#/vinter"
+},
+{
+"k": "a",
+"t": "Blomsterhuset udefra: hjørnebutik med grøn markise med telefonnummeret og blomster og planter på fortovet",
+"h": "#/"
+},
+{
+"k": "a",
+"t": "Blomsterhuset, forside",
+"h": "#/p/2"
+},
+{
+"k": "a",
+"t": "Brud med en buket af hvide roser, brudeslør og eukalyptus",
+"h": "#/p/2"
+},
+{
+"k": "a",
+"t": "Brud med en rund buket af røde og cremefarvede roser og blondebånd",
+"h": "#/bryllup"
+},
+{
+"k": "a",
+"t": "Brudebuket med dybrøde roser og brudeslør, bundet med et lyserødt satinbånd",
+"h": "#/bryllup"
+},
+{
+"k": "a",
+"t": "Brudebuket med hvide amaryllis, bordeaux krysantemum, ferskenfarvede nelliker og fyr",
+"h": "#/bryllup"
+},
+{
+"k": "a",
+"t": "Buket af hvide roser og eukalyptus med et hvidt satinbånd",
+"h": "#/bryllup"
+},
+{
+"k": "a",
+"t": "Buket med bordeauxfarvede georginer, hvide lisianthus og blå mandstro i en hånd",
+"h": "#/p/2"
+},
+{
+"k": "a",
+"t": "Buket med cremefarvede og lilla roser, vibeæg og bregne i en glasvase",
+"h": "#/p/2"
+},
+{
+"k": "a",
+"t": "Buket med hvide roser, tulipaner og løvemund i en blå og hvid vase",
+"h": "#/buketter"
+},
+{
+"k": "a",
+"t": "Buket med kobberfarvede roser, mørkerøde nelliker, orkidé, gran og små Dannebrogsflag i en glasvase",
+"h": "#/buketter"
+},
+{
+"k": "a",
+"t": "Buket med lyserøde roser, bordeaux krysantemum og røde nelliker i rosa papir, holdt i en hånd",
+"h": "#/p/2"
+},
+{
+"k": "a",
+"t": "Buket med lyserøde, lilla og ferskenfarvede roser og levkøj i en lyseblå vase",
+"h": "#/buketter"
+},
+{
+"k": "a",
+"t": "Buket med orange og ferskenfarvede roser, gyldenris og blå mandstro i en gul vase",
+"h": "#/buketter"
+},
+{
+"k": "a",
+"t": "Buket med rosa orkidéer, lilla roser, røde nelliker og grankogler i en glasvase",
+"h": "#/p/2"
+},
+{
+"k": "a",
+"t": "Buket med røde roser, lilla anemoner og bordeaux krysantemum i en hvid vase med grønne blade",
+"h": "#/buketter"
+},
+{
+"k": "a",
+"t": "Fem flasker vin: rød, hvid, mousserende, rosé og pinot noir",
+"h": "#/gaver"
+},
+{
+"k": "a",
+"t": "Flere",
+"h": "#/kasse"
+},
+{
+"k": "a",
+"t": "Forrige uge",
+"h": "#/kasse"
+},
+{
+"k": "a",
+"t": "Fredag 11. december",
+"h": "#/kasse"
+},
+{
+"k": "a",
+"t": "Fredag 4. december, kan ikke vælges",
+"h": "#/kasse"
+},
+{
+"k": "a",
+"t": "Færre",
+"h": "#/kasse"
+},
+{
+"k": "a",
+"t": "Hjerte af grøn mos med mørkerøde roser, hvide kalla og brudeslør på en gravsten",
+"h": "#/baare"
+},
+{
+"k": "a",
+"t": "Hjerte af hvide og cremefarvede roser med fint grønt",
+"h": "#/baare"
+},
+{
+"k": "a",
+"t": "Hovedmenu",
+"h": "#/p/2"
+},
+{
+"k": "a",
+"t": "Hånd der holder et kort med teksten Du er guld værd",
+"h": "#/gaver"
+},
+{
+"k": "a",
+"t": "Hånd der holder et kort med teksten En sidste hilsen",
+"h": "#/gaver"
+},
+{
+"k": "a",
+"t": "Høj buket med pink roser, hvide liljer og løvemund",
+"h": "#/buketter"
+},
+{
+"k": "a",
+"t": "Kort over Blomsterhuset, Holmbladsgade 11",
+"h": "#/privatliv"
+},
+{
+"k": "a",
+"t": "Kurv, 0 varer",
+"h": "#/p/2"
+},
+{
+"k": "a",
+"t": "Kurv, 1 vare",
+"h": "#/p/2"
+},
+{
+"k": "a",
+"t": "Kurv, 10 varer",
+"h": "#/p/21"
+},
+{
+"k": "a",
+"t": "Kurv, 11 varer",
+"h": "#/p/22"
+},
+{
+"k": "a",
+"t": "Kurv, 12 varer",
+"h": "#/p/10"
+},
+{
+"k": "a",
+"t": "Kurv, 13 varer",
+"h": "#/p/2"
+},
+{
+"k": "a",
+"t": "Kurv, 14 varer",
+"h": "#/p/3"
+},
+{
+"k": "a",
+"t": "Kurv, 15 varer",
+"h": "#/p/4"
+},
+{
+"k": "a",
+"t": "Kurv, 16 varer",
+"h": "#/p/5"
+},
+{
+"k": "a",
+"t": "Kurv, 17 varer",
+"h": "#/p/11"
+},
+{
+"k": "a",
+"t": "Kurv, 18 varer",
+"h": "#/p/17"
+},
+{
+"k": "a",
+"t": "Kurv, 19 varer",
+"h": "#/p/9"
+},
+{
+"k": "a",
+"t": "Kurv, 2 varer",
+"h": "#/p/4"
+},
+{
+"k": "a",
+"t": "Kurv, 20 varer",
+"h": "#/p/6"
+},
+{
+"k": "a",
+"t": "Kurv, 21 varer",
+"h": "#/p/7"
+},
+{
+"k": "a",
+"t": "Kurv, 22 varer",
+"h": "#/p/18"
+},
+{
+"k": "a",
+"t": "Kurv, 23 varer",
+"h": "#/p/12"
+},
+{
+"k": "a",
+"t": "Kurv, 24 varer",
+"h": "#/p/8"
+},
+{
+"k": "a",
+"t": "Kurv, 25 varer",
+"h": "#/p/13"
+},
+{
+"k": "a",
+"t": "Kurv, 26 varer",
+"h": "#/gaver"
+},
+{
+"k": "a",
+"t": "Kurv, 27 varer",
+"h": "#/p/2"
+},
+{
+"k": "a",
+"t": "Kurv, 28 varer",
+"h": "#/p/8"
+},
+{
+"k": "a",
+"t": "Kurv, 3 varer",
+"h": "#/kasse"
+},
+{
+"k": "a",
+"t": "Kurv, 4 varer",
+"h": "#/p/1"
+},
+{
+"k": "a",
+"t": "Kurv, 5 varer",
+"h": "#/p/14"
+},
+{
+"k": "a",
+"t": "Kurv, 6 varer",
+"h": "#/p/15"
+},
+{
+"k": "a",
+"t": "Kurv, 7 varer",
+"h": "#/p/16"
+},
+{
+"k": "a",
+"t": "Kurv, 8 varer",
+"h": "#/p/19"
+},
+{
+"k": "a",
+"t": "Kurv, 9 varer",
+"h": "#/p/20"
+},
+{
+"k": "a",
+"t": "Liggende gravdekoration af gran med røde roser, grankogler og tørrede strå på sort granit",
+"h": "#/baare"
+},
+{
+"k": "a",
+"t": "Luk",
+"h": "#/kasse"
+},
+{
+"k": "a",
+"t": "Lørdag 12. december",
+"h": "#/kasse"
+},
+{
+"k": "a",
+"t": "Lørdag 5. december, kan ikke vælges",
+"h": "#/kasse"
+},
+{
+"k": "a",
+"t": "Mandag 30. november, kan ikke vælges",
+"h": "#/kasse"
+},
+{
+"k": "a",
+"t": "Mandag 7. december",
+"h": "#/kasse"
+},
+{
+"k": "a",
+"t": "Mandag 7. december, fuldt booket",
+"h": "#/kasse"
+},
+{
+"k": "a",
+"t": "Menu",
+"h": "#/p/2"
+},
+{
+"k": "a",
+"t": "Nærbillede af georginer, lisianthus og blå mandstro med et cremefarvet silkebånd",
+"h": "#/bryllup"
+},
+{
+"k": "a",
+"t": "Næste uge",
+"h": "#/kasse"
+},
+{
+"k": "a",
+"t": "Onsdag 2. december, kan ikke vælges",
+"h": "#/kasse"
+},
+{
+"k": "a",
+"t": "Onsdag 9. december",
+"h": "#/kasse"
+},
+{
+"k": "a",
+"t": "Prisniveau 1 af 3",
+"h": "#/gaver"
+},
+{
+"k": "a",
+"t": "Prisniveau 2 af 3",
+"h": "#/gaver"
+},
+{
+"k": "a",
+"t": "Prisniveau 3 af 3",
+"h": "#/gaver"
+},
+{
+"k": "a",
+"t": "Ring til butikken på 32 54 30 64",
+"h": "#/p/2"
+},
+{
+"k": "a",
+"t": "Rund buket af røde og cremefarvede roser med stort blondebånd foran et gardin",
+"h": "#/buketter"
+},
+{
+"k": "a",
+"t": "Rund buket af røde og cremefarvede roser på en lænestol, med blondebånd",
+"h": "#/bryllup"
+},
+{
+"k": "a",
+"t": "Se billede 1",
+"h": "#/p/2"
+},
+{
+"k": "a",
+"t": "Se billede 2",
+"h": "#/p/2"
+},
+{
+"k": "a",
+"t": "Se billede 3",
+"h": "#/p/5"
+},
+{
+"k": "a",
+"t": "Seks flasker vin, blandt andet bordeaux, riesling, crémant og rosé",
+"h": "#/gaver"
+},
+{
+"k": "a",
+"t": "Skriv selv eller tryk på et forslag",
+"h": "#/p/8"
+},
+{
+"k": "a",
+"t": "Søndag 13. december",
+"h": "#/kasse"
+},
+{
+"k": "a",
+"t": "Søndag 6. december",
+"h": "#/kasse"
+},
+{
+"k": "a",
+"t": "Tirsdag 1. december, kan ikke vælges",
+"h": "#/kasse"
+},
+{
+"k": "a",
+"t": "Tirsdag 8. december, fuldt booket",
+"h": "#/kasse"
+},
+{
+"k": "a",
+"t": "Torsdag 10. december",
+"h": "#/kasse"
+},
+{
+"k": "a",
+"t": "Torsdag 3. december, kan ikke vælges",
+"h": "#/kasse"
+},
+{
+"k": "a",
+"t": "Tre flasker vin: rød, mousserende og rosé",
+"h": "#/gaver"
+},
+{
+"k": "a",
+"t": "fx Anne og Peter",
+"h": "#/p/8"
+},
+{
+"k": "a",
+"t": "fx Sundby Kirke",
+"h": "#/kasse"
+},
+{
+"k": "a",
+"t": "fx farver, kjolen, stemningen og hvor mange buketter I skal bruge",
+"h": "#/bryllup-snak"
+},
+{
+"k": "a",
+"t": "fx ring på nederste klokke",
+"h": "#/kasse"
+},
+{
+"k": "a",
+"t": "fx st. tv eller 2. th",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "(vælg dag og tidspunkt)",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "(vælg dag og tidsrum)",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "(zone 1: Amager og Christianshavn).",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "(zone 2: Dragør og resten af København).",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "(zone 3: uden for København).",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": ", du vælger selv tidsrummet",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": ", så ser vi, hvad vi kan gøre.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": ", så ser vi, om vi kan nå det.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": ". CVR-nr.: 20795700",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": ". E-mail:",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": ". Eller hent den hos os.",
+"h": "#/"
+},
+{
+"k": "t",
+"t": ". Husk dit ordrenummer.",
+"h": "#/tak"
+},
+{
+"k": "t",
+"t": ". Prisen for levering ser du i kassen, når du har skrevet adressen.",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": ". Skal det gå hurtigere, så ring til os, så ser vi, om vi kan nå det.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "/ Allehelgen",
+"h": "#/allehelgen"
+},
+{
+"k": "t",
+"t": "/ Book en snak",
+"h": "#/bryllup-snak"
+},
+{
+"k": "t",
+"t": "/ Bordeaux og blå",
+"h": "#/p/1"
+},
+{
+"k": "t",
+"t": "/ Brudebuket, bordeaux og blå",
+"h": "#/p/9"
+},
+{
+"k": "t",
+"t": "/ Brudebuket, hvid",
+"h": "#/p/6"
+},
+{
+"k": "t",
+"t": "/ Brudebuket, rød og hvid",
+"h": "#/p/5"
+},
+{
+"k": "t",
+"t": "/ Brudebuket, vinterhvid",
+"h": "#/p/17"
+},
+{
+"k": "t",
+"t": "/ Brudepigebuket",
+"h": "#/p/7"
+},
+{
+"k": "t",
+"t": "/ Bryllup",
+"h": "#/bryllup"
+},
+{
+"k": "t",
+"t": "/ Buketter",
+"h": "#/buketter"
+},
+{
+"k": "t",
+"t": "/ Bårebuket, rosa og hvid",
+"h": "#/p/8"
+},
+{
+"k": "t",
+"t": "/ Bårebuketter",
+"h": "#/baare"
+},
+{
+"k": "t",
+"t": "/ Efterår",
+"h": "#/efteraar"
+},
+{
+"k": "t",
+"t": "/ Erhverv",
+"h": "#/erhverv"
+},
+{
+"k": "t",
+"t": "/ Forår",
+"h": "#/foraar"
+},
+{
+"k": "t",
+"t": "/ Fødselsdag",
+"h": "#/foedselsdag"
+},
+{
+"k": "t",
+"t": "/ Fødselsdagsbuket med flag",
+"h": "#/p/10"
+},
+{
+"k": "t",
+"t": "/ Gaver og kort",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "/ God bedring",
+"h": "#/god-bedring"
+},
+{
+"k": "t",
+"t": "/ Gravdekoration med gran",
+"h": "#/p/13"
+},
+{
+"k": "t",
+"t": "/ Handelsbetingelser",
+"h": "#/handelsbetingelser"
+},
+{
+"k": "t",
+"t": "/ Hjerte af hvide roser",
+"h": "#/p/18"
+},
+{
+"k": "t",
+"t": "/ Hjerte af mos",
+"h": "#/p/12"
+},
+{
+"k": "t",
+"t": "/ Hvid morgen",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "/ Hvide tulipaner og roser",
+"h": "#/p/21"
+},
+{
+"k": "t",
+"t": "/ Højtider",
+"h": "#/hojtider"
+},
+{
+"k": "t",
+"t": "/ Jul og nytår",
+"h": "#/jul"
+},
+{
+"k": "t",
+"t": "/ Kaskadebuket, røde roser",
+"h": "#/p/11"
+},
+{
+"k": "t",
+"t": "/ Kasse",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "/ Konfirmation",
+"h": "#/konfirmation"
+},
+{
+"k": "t",
+"t": "/ Kurv",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "/ Kvindernes kampdag",
+"h": "#/kvindernes-kampdag"
+},
+{
+"k": "t",
+"t": "/ Kærlighed",
+"h": "#/kaerlighed"
+},
+{
+"k": "t",
+"t": "/ Kærlighedsbuket, rød og hvid",
+"h": "#/p/3"
+},
+{
+"k": "t",
+"t": "/ Lilla og creme",
+"h": "#/p/16"
+},
+{
+"k": "t",
+"t": "/ Mest populære",
+"h": "#/populaere"
+},
+{
+"k": "t",
+"t": "/ Mors dag",
+"h": "#/mors-dag"
+},
+{
+"k": "t",
+"t": "/ Ny baby",
+"h": "#/ny-baby"
+},
+{
+"k": "t",
+"t": "/ Om os",
+"h": "#/om"
+},
+{
+"k": "t",
+"t": "/ Orange solskin",
+"h": "#/p/20"
+},
+{
+"k": "t",
+"t": "/ Orkidé og kogler",
+"h": "#/p/15"
+},
+{
+"k": "t",
+"t": "/ Pastel",
+"h": "#/p/22"
+},
+{
+"k": "t",
+"t": "/ Privatlivspolitik",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "/ Påske",
+"h": "#/paaske"
+},
+{
+"k": "t",
+"t": "/ Rosa fest",
+"h": "#/p/14"
+},
+{
+"k": "t",
+"t": "/ Roser og liljer",
+"h": "#/p/4"
+},
+{
+"k": "t",
+"t": "/ Røde roser og anemoner",
+"h": "#/p/19"
+},
+{
+"k": "t",
+"t": "/ Sommer",
+"h": "#/sommer"
+},
+{
+"k": "t",
+"t": "/ Spørgsmål",
+"h": "#/faq"
+},
+{
+"k": "t",
+"t": "/ Studenter",
+"h": "#/studenter"
+},
+{
+"k": "t",
+"t": "/ Sæson",
+"h": "#/saeson"
+},
+{
+"k": "t",
+"t": "/ Tillykke",
+"h": "#/tillykke"
+},
+{
+"k": "t",
+"t": "/ Under 350 kr.",
+"h": "#/under-350"
+},
+{
+"k": "t",
+"t": "/ Valentinsdag",
+"h": "#/valentinsdag"
+},
+{
+"k": "t",
+"t": "/ Vinter",
+"h": "#/vinter"
+},
+{
+"k": "t",
+"t": "0 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1 x Bordeaux og blå: 349 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1 x Brudebuket, bordeaux og blå: 595 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1 x Brudebuket, hvid: 595 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1 x Brudebuket, rød og hvid: 595 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1 x Brudebuket, vinterhvid: 649 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1 x Brudepigebuket: 295 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1 x Bårebuket, rosa og hvid, Bånd: \"Tak for alt\", fra Anne og Peter",
+"h": "#/tak"
+},
+{
+"k": "t",
+"t": "1 x Bårebuket, rosa og hvid, Bånd: \"Tak for alt\", fra Anne og Peter: 590 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1 x Bårebuket, rosa og hvid: 495 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1 x Fødselsdagsbuket med flag: 379 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1 x Gravdekoration med gran: 449 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1 x Hjerte af hvide roser: 895 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1 x Hjerte af mos: 695 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1 x Hvid morgen",
+"h": "#/tak"
+},
+{
+"k": "t",
+"t": "1 x Hvid morgen: 299 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1 x Hvide tulipaner og roser: 449 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1 x Kaskadebuket, røde roser: 795 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1 x Kærlighedsbuket, rød og hvid: 329 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1 x Lilla og creme: 429 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1 x Orange solskin: 399 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1 x Orkidé og kogler: 449 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1 x Pastel: 449 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1 x Rosa fest: 399 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1 x Roser og liljer",
+"h": "#/tak"
+},
+{
+"k": "t",
+"t": "1 x Roser og liljer: 399 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1 x Røde roser og anemoner: 429 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1 x Sidste hilsen-kort: 35 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1. Hvem er vi",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1. Hvem har ansvaret for dine oplysninger",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "1.190 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1.193 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "1.196 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "10 buketter",
+"h": "#/foedselsdag"
+},
+{
+"k": "t",
+"t": "10. Hvis der er noget galt",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "105 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "105 kr. i zone 3: uden for København",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "11. Vin",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "12 buketter",
+"h": "#/buketter"
+},
+{
+"k": "t",
+"t": "12. Dine oplysninger",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "12.343 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "12.393 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "12.448 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "12.838 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "12.888 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "12.943 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "13. Klager",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "14. februar",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "149 kr.",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "149 kr. pr. flaske",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "2 buketter",
+"h": "#/allehelgen"
+},
+{
+"k": "t",
+"t": "2 x Brudebuket, rød og hvid: 1.190 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "2 x Bårebuket, rosa og hvid: 990 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "2 x Festvin, rød: 298 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "2 x Hvid morgen: 598 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "2. Hvilke oplysninger vi gemmer",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "2. Sådan bestiller du",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "2300 København S",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "249 kr.",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "249 kr. pr. flaske",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "28. marts",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "295 kr.",
+"h": "#/bryllup"
+},
+{
+"k": "t",
+"t": "298 kr.",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "299 kr.",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "3 buketter",
+"h": "#/ny-baby"
+},
+{
+"k": "t",
+"t": "3. Hvorfor vi gemmer dem",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "3. Priser",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "30. november - 6. december 2026",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "329 kr.",
+"h": "#/buketter"
+},
+{
+"k": "t",
+"t": "349 kr.",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "35 kr.",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "35 kr. pr. stk.",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "379 kr.",
+"h": "#/buketter"
+},
+{
+"k": "t",
+"t": "399 kr.",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "4 buketter",
+"h": "#/kaerlighed"
+},
+{
+"k": "t",
+"t": "4 buketter og dekorationer",
+"h": "#/baare"
+},
+{
+"k": "t",
+"t": "4 x Hvid morgen: 1.196 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "4. Betaling",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "4. Hvem får dine oplysninger",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "429 kr.",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "449 kr.",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "495 kr.",
+"h": "#/baare"
+},
+{
+"k": "t",
+"t": "5 buketter",
+"h": "#/god-bedring"
+},
+{
+"k": "t",
+"t": "5 år fra udgangen af det regnskabsår, de hører til. Det kræver bogføringsloven.",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "5. Hvor længe vi gemmer dem",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "5. Levering",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "50 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "50 kr. i zone 1: Amager og Christianshavn",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "590 kr.",
+"h": "#/p/8"
+},
+{
+"k": "t",
+"t": "595 kr.",
+"h": "#/bryllup"
+},
+{
+"k": "t",
+"t": "597 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "598 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "6 buketter",
+"h": "#/bryllup"
+},
+{
+"k": "t",
+"t": "6. Afhentning",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "6. Dine rettigheder",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "640 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "649 kr.",
+"h": "#/bryllup"
+},
+{
+"k": "t",
+"t": "695 kr.",
+"h": "#/baare"
+},
+{
+"k": "t",
+"t": "698 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "7. Klage",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "7. Om blomsterne",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "7. december - 13. december 2026",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "7. november",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "748 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "75 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "75 kr. i zone 2: Dragør og resten af København og Frederiksberg",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "773 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "795 kr.",
+"h": "#/bryllup"
+},
+{
+"k": "t",
+"t": "8. Cookies",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "8. Fortrydelsesret",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "8. marts",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "803 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "894 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "895 kr.",
+"h": "#/baare"
+},
+{
+"k": "t",
+"t": "9. Afbestilling og ændringer",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "9. maj",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "944 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "99 kr.",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "99 kr. pr. flaske",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "990 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "997 kr.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Admin for butikken",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Adressen er",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Afdøde: Karen Jensen",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Afdødes navn",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Afhentning",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Afhentning i butikken",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Afhentning i butikken er gratis. Du ser den samlede pris, før du betaler.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Afhentning i butikken,",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Afhentningsdag",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Afvis betaling",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Alle buketter",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Alle buketter bliver bundet i hånden. Billederne viser eksempler. Blomster skifter med årstiden, så din buket kan se lidt anderledes ud. Mangler vi en blomst, bruger vi en anden i samme farve og stil og til mindst samme værdi.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Alle priser er i danske kroner og med 25 % moms. Levering koster:",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Allehelgen",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Amagerbro ·",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Amaryllis, krysantemum, nelliker, voksblomst, orange bær, fyr og eukalyptus",
+"h": "#/p/17"
+},
+{
+"k": "t",
+"t": "Andet",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Antal",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "April og maj",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Arbejdsplads",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Arrangementer",
+"h": "#/erhverv"
+},
+{
+"k": "t",
+"t": "BH-1171",
+"h": "#/tak"
+},
+{
+"k": "t",
+"t": "BH-1172",
+"h": "#/tak"
+},
+{
+"k": "t",
+"t": "BLOMSTERHUSET",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Begravelse og bisættelse",
+"h": "#/p/18"
+},
+{
+"k": "t",
+"t": "Begravelse, bisættelse og gravsted",
+"h": "#/p/12"
+},
+{
+"k": "t",
+"t": "Beløb",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Besked til chaufføren (valgfri)",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Bestil i dag, så leverer vi tidligst i morgen.",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Bestil senest dagen før, så leverer vi på den dag, du vælger. Du vælger selv tidsrummet:",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Bestil senest dagen før. Du vælger selv dag og tidsrum:",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Bestil senest dagen før. Skal det gå hurtigere, så ring til os på",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Bestilling",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Besøg os",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Betal med MobilePay",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Betalingen blev afvist, og du er ikke blevet trukket. Prøv igen, eller ring til os på",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Betalingen er godkendt, og vi har sendt en bekræftelse til",
+"h": "#/tak"
+},
+{
+"k": "t",
+"t": "Betalingen er ikke gennemført. Tryk på \"Betal med MobilePay\" for at prøve igen.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Bisættelse og begravelse",
+"h": "#/p/8"
+},
+{
+"k": "t",
+"t": "Blomster",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Blomster efter årstiden. Vælg en årstid.",
+"h": "#/saeson"
+},
+{
+"k": "t",
+"t": "Blomster med duft af",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Blomster til det sidste farvel. Bårebuketter, hjerter og gravdekorationer, bundet med omtanke.",
+"h": "#/baare"
+},
+{
+"k": "t",
+"t": "Blomster til en bisættelse eller begravelse leverer vi i kirken eller kapellet i god tid før ceremonien.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Blomster til jeres dag. Brudebuketter og buketter til brudepigerne.",
+"h": "#/bryllup"
+},
+{
+"k": "t",
+"t": "Blomster til kvinderne i dit liv den 8. marts.",
+"h": "#/kvindernes-kampdag"
+},
+{
+"k": "t",
+"t": "Blomster til virksomheder",
+"h": "#/om"
+},
+{
+"k": "t",
+"t": "Blomster til åbninger, fester, konferencer og mindehøjtideligheder.",
+"h": "#/erhverv"
+},
+{
+"k": "t",
+"t": "Blomsterhuset",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Blomsterhuset har ligget på Holmbladsgade på Amagerbro i over 28 år. Her bliver blomsterne bundet i hånden hver morgen, og du kan både få dem leveret og hente dem hos os.",
+"h": "#/om"
+},
+{
+"k": "t",
+"t": "Blomsterhuset, Holmbladsgade 11, 2300 København S. CVR-nr. 20795700. Prototype.",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Blomsterhuset, Holmbladsgade 11, 2300 København S. Telefon:",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "Bobler",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Bolig",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Book en snak",
+"h": "#/bryllup"
+},
+{
+"k": "t",
+"t": "Book en snak om jeres bryllup",
+"h": "#/bryllup"
+},
+{
+"k": "t",
+"t": "Book en snak om jeres bryllup, så ringer vi og hjælper med resten af blomsterne.",
+"h": "#/p/5"
+},
+{
+"k": "t",
+"t": "Book en snak, så hjælper vi med resten.",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Bordeaux georginer, hvide lisianthus og blå mandstro.",
+"h": "#/bryllup"
+},
+{
+"k": "t",
+"t": "Bordeaux og blå",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Bordeaux og blå, 349 kr.",
+"h": "#/p/1"
+},
+{
+"k": "t",
+"t": "Bordeaux, hvid og blå",
+"h": "#/p/1"
+},
+{
+"k": "t",
+"t": "Brudebuket, bordeaux og blå",
+"h": "#/bryllup"
+},
+{
+"k": "t",
+"t": "Brudebuket, bordeaux og blå, 595 kr.",
+"h": "#/p/9"
+},
+{
+"k": "t",
+"t": "Brudebuket, hvid",
+"h": "#/bryllup"
+},
+{
+"k": "t",
+"t": "Brudebuket, hvid, 595 kr.",
+"h": "#/p/6"
+},
+{
+"k": "t",
+"t": "Brudebuket, rød og hvid",
+"h": "#/bryllup"
+},
+{
+"k": "t",
+"t": "Brudebuket, rød og hvid, 595 kr.",
+"h": "#/p/5"
+},
+{
+"k": "t",
+"t": "Brudebuket, vinterhvid",
+"h": "#/bryllup"
+},
+{
+"k": "t",
+"t": "Brudebuket, vinterhvid, 649 kr.",
+"h": "#/p/17"
+},
+{
+"k": "t",
+"t": "Brudebuketter og buketter til brudepigerne.",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Brudebuketter og buketter til brudepigerne. Fortæl os om jeres dag, farver og stemning, så sammensætter vi blomsterne sammen med jer.",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Brudepigebuket",
+"h": "#/bryllup"
+},
+{
+"k": "t",
+"t": "Brudepigebuket, 295 kr.",
+"h": "#/p/7"
+},
+{
+"k": "t",
+"t": "Brudepiger og andre i bryllupsfølget",
+"h": "#/p/7"
+},
+{
+"k": "t",
+"t": "Brug for hjælp? Ring til os på",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Bryllup",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Bryllup, gerne i efterår og vinter",
+"h": "#/p/9"
+},
+{
+"k": "t",
+"t": "Bryllup, især om vinteren",
+"h": "#/p/17"
+},
+{
+"k": "t",
+"t": "Bryllupsforespørgsler:",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "Buketter",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Buketter og dekorationer med gran, kogler og dybrøde roser til jul og nytår.",
+"h": "#/jul"
+},
+{
+"k": "t",
+"t": "Buketter og dekorationer til receptionen, mødelokalet eller butiksvinduet.",
+"h": "#/erhverv"
+},
+{
+"k": "t",
+"t": "Buketter til",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Buketter til den nye baby",
+"h": "#/ny-baby"
+},
+{
+"k": "t",
+"t": "Buketter til fødselsdagen, med eller uden flag. Bestil i dag, så leverer vi i morgen.",
+"h": "#/foedselsdag"
+},
+{
+"k": "t",
+"t": "Buketter til konfirmanden og til festbordet. Konfirmationerne ligger i april og maj.",
+"h": "#/konfirmation"
+},
+{
+"k": "t",
+"t": "Buketter til medarbejdere, kunder og samarbejdspartnere ved jubilæer, fødselsdage og tak.",
+"h": "#/erhverv"
+},
+{
+"k": "t",
+"t": "Buketter til årets højtider. Den næste højtid står først.",
+"h": "#/hojtider"
+},
+{
+"k": "t",
+"t": "Buketter under 350 kr.",
+"h": "#/under-350"
+},
+{
+"k": "t",
+"t": "Bundet tidligt om morgenen",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "By",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Bånd: \"Tak for alt\", fra Anne og Peter",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Bårebuket",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Bårebuket, rosa og hvid",
+"h": "#/baare"
+},
+{
+"k": "t",
+"t": "Bårebuket, rosa og hvid, 495 kr.",
+"h": "#/p/8"
+},
+{
+"k": "t",
+"t": "Bårebuket, rosa og hvid, med sørgebånd, 590 kr.",
+"h": "#/p/8"
+},
+{
+"k": "t",
+"t": "Bårebuketter",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Bårebuketter, hjerter og gravdekorationer, bundet med omtanke.",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "CVR-nr.: 20795700",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Cremefarvede og lilla roser med vibeæg, julerose og bregne.",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Cymbidium-orkidé, roser, nelliker, skimmia, grankogler og grønt",
+"h": "#/p/15"
+},
+{
+"k": "t",
+"t": "Dage med",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Dagen for bisættelsen",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Dato for brylluppet",
+"h": "#/bryllup-snak"
+},
+{
+"k": "t",
+"t": "De buketter, flest vælger hos os. Bundet i hånden på Holmbladsgade og leveret fra i morgen.",
+"h": "#/populaere"
+},
+{
+"k": "t",
+"t": "December",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Den, der kører buketten ud, ser modtagerens navn, adresse og telefonnummer.",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "Denne side er en prototype og modtager ikke ordrer endnu.",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Der er ikke fortrydelsesret på friske blomster, fordi de hurtigt bliver dårlige. Der er heller ikke fortrydelsesret på ting, der er lavet efter dine ønsker, fx et kort med din hilsen eller et sørgebånd med tekst (forbrugeraftaleloven § 18, stk. 2, nr. 3 og 4).",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Der mangler 1 oplysning. Vi har markeret den med rødt.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Der mangler 10 oplysninger. Vi har markeret dem med rødt.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Der mangler 11 oplysninger. Vi har markeret dem med rødt.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Der mangler 2 oplysninger. Vi har markeret dem med rødt.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Der mangler 3 oplysninger. Vi har markeret dem med rødt.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Der mangler 4 oplysninger. Vi har markeret dem med rødt.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Der mangler 5 oplysninger. Vi har markeret dem med rødt.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Der mangler 6 oplysninger. Vi har markeret dem med rødt.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Der mangler 7 oplysninger. Vi har markeret dem med rødt.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Der mangler 8 oplysninger. Vi har markeret dem med rødt.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Der mangler 9 oplysninger. Vi har markeret dem med rødt.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Det afhænger af, hvor buketten skal hen. Når du har skrevet postnummeret i kassen, ser du prisen for levering og den samlede pris, før du betaler.",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Det er samme nummer som dit eget. Er det modtagerens?",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Det firma, der driver vores hjemmeside og database (Cloudflare). De må kun bruge oplysningerne på vores vegne.",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "Det har du bestilt",
+"h": "#/tak"
+},
+{
+"k": "t",
+"t": "Din bestilling",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Din hilsen:",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "Din kurv",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Dine oplysninger",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Dit mobilnummer",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Dit navn",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Dit ordrenummer er",
+"h": "#/tak"
+},
+{
+"k": "t",
+"t": "Du betaler med MobilePay. Når du godkender betalingen, bliver beløbet reserveret på din konto. Pengene bliver først trukket, når buketten bliver sendt afsted eller er klar til at blive hentet. Vi ser aldrig dine kortoplysninger.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Du har ret til at se de oplysninger, vi har om dig, og til at få dem rettet eller slettet. Du kan også gøre indsigelse eller bede os om at begrænse, hvordan vi bruger dem, og du kan få dine oplysninger udleveret. Ring eller skriv til os. Oplysninger, som bogføringsloven kræver, at vi gemmer, kan vi dog først slette, når tiden er gået.",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "Du har valgt",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Du har valgt et håndskrevet kort. Skriv din hilsen her, så skriver vi den i hånden.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Du har vin i kurven. Vi sælger kun vin til personer over 18 år.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Du henter buketten i butikken på den dag, du har valgt, i vores åbningstid: mandag-fredag 9:30-18:30, lørdag 10:00-18:00 og søndag 10:00-17:00.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Du kan bestille uden at oprette en konto. Aftalen er indgået, når du har godkendt betalingen i MobilePay. Du får en ordrebekræftelse på e-mail. Tjek, at oplysningerne er rigtige, og ring til os, hvis der er en fejl.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Duft",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Dybe bordeauxfarver mod hvidt og blåt. De mørke georginer giver buketten tyngde, de hvide lisianthus gør den blød, og den blå mandstro giver et køligt, næsten skovagtigt udtryk. Bundet i hånden med eukalyptus og et blødt silkebånd.",
+"h": "#/p/1"
+},
+{
+"k": "t",
+"t": "Dybe, varme farver til de mørke måneder.",
+"h": "#/efteraar"
+},
+{
+"k": "t",
+"t": "Dybrød, hvid og lyserød",
+"h": "#/p/11"
+},
+{
+"k": "t",
+"t": "Dybrøde roser, der løber ud i en lang kaskade af brudeslør.",
+"h": "#/bryllup"
+},
+{
+"k": "t",
+"t": "E-mail (til ordrebekræftelse)",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "E-mail:",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Efterår",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Efterårsbuketter",
+"h": "#/efteraar"
+},
+{
+"k": "t",
+"t": "En blomsterbutik på Holmbladsgade på Amagerbro, hvor buketterne bliver bundet i hånden hver morgen.",
+"h": "#/om"
+},
+{
+"k": "t",
+"t": "En blød og naturlig brudebuket af hvide roser, brudeslør og eukalyptus. Spørg os, hvis du ønsker andre farver eller bånd.",
+"h": "#/p/6"
+},
+{
+"k": "t",
+"t": "En blød og romantisk buket i lilla og creme. Cremefarvede og lilla roser står sammen med ternede vibeæg og dybrøde juleroser, og bregne og sølvblade giver den et let og naturligt udtryk.",
+"h": "#/p/16"
+},
+{
+"k": "t",
+"t": "En blød og romantisk buket i pastelfarver. Roser i lyserød, lilla og fersken står sammen med duftende lilla levkøj, lyserød alstroemeria og lisianthus, og friske grønne blade giver ro.",
+"h": "#/p/22"
+},
+{
+"k": "t",
+"t": "En brudebuket til jer, der gerne vil have farve. Dybe bordeaux georginer og bløde hvide lisianthus møder kølig blå mandstro og lyseblå småblomster. Den er bundet løst med eukalyptus og et cremefarvet silkebånd og er smuk til et bryllup i efteråret eller vinteren.",
+"h": "#/p/9"
+},
+{
+"k": "t",
+"t": "En dyb og romantisk buket. Klare røde roser står mod mørkt lilla anemoner og runde bordeaux krysantemum, og runde eukalyptusblade og friske kviste af thuja gør den let og grøn.",
+"h": "#/p/19"
+},
+{
+"k": "t",
+"t": "En festlig og fyldig buket i rosa og bordeaux. Lyserøde roser og alstroemeria møder store bordeaux krysantemum og dybrøde nelliker, og grene af fyr og eukalyptus gør den frisk. Pakket ind i blødt rosa papir, så den er klar til at blive givet.",
+"h": "#/p/14"
+},
+{
+"k": "t",
+"t": "En glad og farverig buket, der lyser op i stuen. Store orange og ferskenfarvede roser står sammen med gul gyldenris, blå mandstro og pink løvemund, og eukalyptus binder det hele sammen.",
+"h": "#/p/20"
+},
+{
+"k": "t",
+"t": "En god og let vin til hverdagen og hyggen.",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "En hilsen til en, der er syg eller på hospitalet. Vi kan levere til hospitaler og plejehjem.",
+"h": "#/god-bedring"
+},
+{
+"k": "t",
+"t": "En høj og fyldig buket med pink roser og hvide liljer, som står frem mod hvid løvemund og brudeslør. Nogle af liljerne er endnu knopper, så buketten ændrer sig fra dag til dag.",
+"h": "#/p/4"
+},
+{
+"k": "t",
+"t": "En lang, liggende dekoration af friske grangrene med dybrøde roser, grankogler, tørrede strå og et bånd i naturfarve. Den er lavet til at ligge på graven eller gravstenen og holder sig flot i den kolde tid.",
+"h": "#/p/13"
+},
+{
+"k": "t",
+"t": "En lys og elegant buket i hvidt og grønt. Store og små hvide roser, fyldte hvide tulipaner og høj hvid løvemund får plads mellem friske eukalyptusblade. Den passer til næsten alle lejligheder.",
+"h": "#/p/21"
+},
+{
+"k": "t",
+"t": "En mindre rund buket af røde og cremefarvede roser med brudeslør og blonde. Den passer til brudebuketten og er let at holde i hånden hele dagen.",
+"h": "#/p/7"
+},
+{
+"k": "t",
+"t": "En ren og rolig buket af hvide roser. Brudeslør og friske eukalyptusblade gør den let og luftig, og et hvidt satinbånd samler den. Den passer lige så godt på et sofabord som i en hånd.",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "En romantisk kærlighedsbuket med røde og cremefarvede roser, omkranset af brudeslør og bundet med et bredt blondebånd. Til kæresten, konen eller hende, du holder af. Til Valentinsdag, jeres årsdag eller bare fordi.",
+"h": "#/p/3"
+},
+{
+"k": "t",
+"t": "En rund, klassisk brudebuket af røde og cremefarvede roser med brudeslør og blonde. Fortæl os om kjolen og jeres dag, så tilpasser vi størrelse, farver og bånd.",
+"h": "#/p/5"
+},
+{
+"k": "t",
+"t": "En stor brudebuket til vinterbrylluppet. Hvide amaryllis lyser op mellem små bordeaux krysantemum, ferskenfarvede nelliker og orange bær, og grene af fyr, eukalyptus og voksblomst gør den luftig. Bundet med et dybrødt silkebånd.",
+"h": "#/p/17"
+},
+{
+"k": "t",
+"t": "En stor og romantisk brudebuket. De dybrøde roser sidder tæt foroven og løber ud i en lang kaskade af brudeslør og fint grønt, som falder blødt ned langs kjolen. Bundet med et lyserødt satinbånd og et lille vedhæng med forbogstav.",
+"h": "#/p/11"
+},
+{
+"k": "t",
+"t": "En varm og festlig buket med kobberfarvede roser, mørkerøde nelliker og en rosa orkidé. Grå eukalyptus, gran, grankogler og røde bær gør den hyggelig og vinterlig, og de små Dannebrogsflag gør den klar til fødselsdagen.",
+"h": "#/p/10"
+},
+{
+"k": "t",
+"t": "En varm og lidt eksotisk buket med rosa cymbidium-orkidéer, lilla roser og dybrøde nelliker. Små grankogler, røde skimmia og friske grene gør den hyggelig og vinterlig.",
+"h": "#/p/15"
+},
+{
+"k": "t",
+"t": "En værdig bårebuket af pink roser, hvide liljer og løvemund med roligt grønt. Skal den være lysere, mørkere eller uden liljer, så sig til, så tilpasser vi den.",
+"h": "#/p/8"
+},
+{
+"k": "t",
+"t": "Er adressen eller modtagerens telefonnummer forkert eller ukendt, kan vi ikke love, at leveringen lykkes. En ny levering koster",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Er du eller modtageren ikke tilfreds med buketten, så kontakt os samme dag, gerne med et billede. Så finder vi en løsning, fx en ny buket eller pengene tilbage. Du har altid reklamationsret efter købeloven.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Er du utilfreds med, hvordan vi bruger dine oplysninger, så kontakt os først. Så finder vi en løsning sammen.",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "Erhverv",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Et bånd med tekst på buketten. Den ene ende har jeres hilsen, den anden jeres navne.",
+"h": "#/p/8"
+},
+{
+"k": "t",
+"t": "Et hjerte af frisk, grøn mos med en bue af mørkerøde roser, hvide kalla og brudeslør. Hjertet kan stå ved kisten under bisættelsen og lægges på graven bagefter.",
+"h": "#/p/12"
+},
+{
+"k": "t",
+"t": "Et smukt og stille hjerte, tæt dækket af hvide og cremefarvede roser, hvide småblomster og voksblomst, med en kant af fint grønt. Hjertet kan stå ved kisten eller urnen og lægges på graven bagefter.",
+"h": "#/p/18"
+},
+{
+"k": "t",
+"t": "Et stille kort til bisættelsen eller begravelsen. Vi skriver din hilsen i hånden.",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Et stort hjerte af hvide og cremefarvede roser med fint grønt.",
+"h": "#/baare"
+},
+{
+"k": "t",
+"t": "Etage og dør",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Fakturaer skal vi gemme efter bogføringsloven (litra c).",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "Fandt du ikke svaret? Ring til os på",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Farver",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Festlige buketter til den nye student, gerne med flag.",
+"h": "#/studenter"
+},
+{
+"k": "t",
+"t": "Festvin",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Festvin, rød, 2 stk.",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Find den rigtige buket",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Find en buket i udvalget. Du skal ikke oprette en konto.",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Find vej",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Flere buketter",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "For at kunne binde, levere og tage betaling for din bestilling og sende dig en bekræftelse. Det er nødvendigt for at opfylde vores aftale med dig (GDPR artikel 6, stk. 1, litra b).",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "For eksempel til de pårørende eller til et hjem.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "For vin har du 14 dages fortrydelsesret fra den dag, vinen er leveret, hvis flasken ikke er åbnet.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Forside",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Forslag: Du kan afbestille eller ændre din bestilling gratis ved at ringe til os senest dagen før kl. 18. Herefter er blomsterne købt ind, og så kan vi ikke give pengene tilbage.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Fortryd",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Fortsæt med at handle",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Fortæl os hvor og hvornår",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Forår",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Forårsbuketter",
+"h": "#/foraar"
+},
+{
+"k": "t",
+"t": "Fra (jeres navne)",
+"h": "#/p/8"
+},
+{
+"k": "t",
+"t": "Fre",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Frisk duft af fyr",
+"h": "#/p/17"
+},
+{
+"k": "t",
+"t": "Frisk duft af gran",
+"h": "#/p/13"
+},
+{
+"k": "t",
+"t": "Frisk duft af gran og eukalyptus",
+"h": "#/p/10"
+},
+{
+"k": "t",
+"t": "Frisk og grøn fra eukalyptus",
+"h": "#/p/1"
+},
+{
+"k": "t",
+"t": "Friske blomster tåler ikke at stå længe ude i frost eller sol, så vælg det der passer til modtageren.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Friske buketter, bundet i hånden tidligt om morgenen hos Blomsterhuset på Holmbladsgade. Få dem leveret fra i morgen, eller hent dem hos os.",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Friske buketter, bundet i hånden. Til fødselsdag, tak og kærlighed.",
+"h": "#/buketter"
+},
+{
+"k": "t",
+"t": "Fuldt",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Færdiggør køb",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Fødselsdag",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Fødselsdag, Mors dag og ny baby",
+"h": "#/p/22"
+},
+{
+"k": "t",
+"t": "Fødselsdag, jubilæum og julehygge",
+"h": "#/p/10"
+},
+{
+"k": "t",
+"t": "Fødselsdag, jubilæum og store øjeblikke",
+"h": "#/p/4"
+},
+{
+"k": "t",
+"t": "Fødselsdag, tak og god bedring",
+"h": "#/p/1"
+},
+{
+"k": "t",
+"t": "Fødselsdag, tak og julehygge",
+"h": "#/p/15"
+},
+{
+"k": "t",
+"t": "Fødselsdag, tak og til mor",
+"h": "#/p/16"
+},
+{
+"k": "t",
+"t": "Fødselsdag, tillykke og kærlighed",
+"h": "#/p/14"
+},
+{
+"k": "t",
+"t": "Fødselsdag, tillykke og tak",
+"h": "#/p/20"
+},
+{
+"k": "t",
+"t": "Fødselsdagsbuket med flag",
+"h": "#/buketter"
+},
+{
+"k": "t",
+"t": "Fødselsdagsbuket med flag, 379 kr.",
+"h": "#/p/10"
+},
+{
+"k": "t",
+"t": "Fødselsdagsbuketter",
+"h": "#/foedselsdag"
+},
+{
+"k": "t",
+"t": "Følger vasen med?",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Gaver",
+"h": "#/erhverv"
+},
+{
+"k": "t",
+"t": "Gaver og kort",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Georginer, lisianthus, blå mandstro, lyseblå småblomster og eukalyptus",
+"h": "#/p/1"
+},
+{
+"k": "t",
+"t": "Giv noget ekstra med",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "God bedring",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "God bedring-buketter",
+"h": "#/god-bedring"
+},
+{
+"k": "t",
+"t": "Godkend betaling",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Godkend betalingen i MobilePay",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Godkend i appen, så binder vi buketten.",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Godkend nemt i appen",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Gran, dybrøde roser, grankogler og tørrede strå.",
+"h": "#/baare"
+},
+{
+"k": "t",
+"t": "Gran, kogler og dybrøde roser til den kolde tid.",
+"h": "#/vinter"
+},
+{
+"k": "t",
+"t": "Gran, røde roser, grankogler og tørrede strå",
+"h": "#/p/13"
+},
+{
+"k": "t",
+"t": "Gravdekoration med gran",
+"h": "#/baare"
+},
+{
+"k": "t",
+"t": "Gravdekoration med gran, 449 kr.",
+"h": "#/p/13"
+},
+{
+"k": "t",
+"t": "Gravsted, mindedage og jul",
+"h": "#/p/13"
+},
+{
+"k": "t",
+"t": "Grøn, dybrød og natur",
+"h": "#/p/13"
+},
+{
+"k": "t",
+"t": "Grøn, mørkerød og hvid",
+"h": "#/p/12"
+},
+{
+"k": "t",
+"t": "Gå til kassen",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Gør gaven lidt større. Kort og vin bliver leveret sammen med buketten.",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Handelsbetingelser",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Har du en klage, så kontakt os først. Finder vi ikke en løsning sammen, kan du klage til Nævnenes Hus, Toldboden 2, 8800 Viborg,",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Har du spørgsmål til din bestilling, så ring til os på",
+"h": "#/tak"
+},
+{
+"k": "t",
+"t": "Her kan du læse, hvilke oplysninger vi gemmer, hvorfor, og hvor længe. Kort sagt: Vi bruger kun dine oplysninger til at binde, levere og betale for din buket. Vi sælger dem aldrig, og vi sender ikke reklamer.",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "Hjerte af hvide roser",
+"h": "#/baare"
+},
+{
+"k": "t",
+"t": "Hjerte af hvide roser, 895 kr.",
+"h": "#/p/18"
+},
+{
+"k": "t",
+"t": "Hjerte af mos",
+"h": "#/baare"
+},
+{
+"k": "t",
+"t": "Hjerte af mos, 695 kr.",
+"h": "#/p/12"
+},
+{
+"k": "t",
+"t": "Hjerter og dekorationer til graven, når vi mindes vores kære den første søndag i november.",
+"h": "#/allehelgen"
+},
+{
+"k": "t",
+"t": "Hjælp",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Holmbladsgade 11",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Holmbladsgade 11, 2300 København S",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Holmbladsgade 11, Amagerbro",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Holmbladsgade 11. Hent den i vores åbningstid.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Hospital eller plejehjem",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Hvad koster det at få leveret blomster?",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Hvad sker der, hvis modtageren ikke er hjemme?",
+"h": "#/faq"
+},
+{
+"k": "t",
+"t": "Hvid",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Hvid morgen",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Hvid morgen, 299 kr.",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Hvid og grøn",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Hvid, bordeaux, fersken og grøn",
+"h": "#/p/17"
+},
+{
+"k": "t",
+"t": "Hvid, creme og grøn",
+"h": "#/p/21"
+},
+{
+"k": "t",
+"t": "Hvide amaryllis, bordeaux krysantemum, ferskenfarvede nelliker og fyr.",
+"h": "#/bryllup"
+},
+{
+"k": "t",
+"t": "Hvide og cremefarvede roser, hvide småblomster, voksblomst og fint grønt",
+"h": "#/p/18"
+},
+{
+"k": "t",
+"t": "Hvide roser med brudeslør og eukalyptus.",
+"h": "#/buketter"
+},
+{
+"k": "t",
+"t": "Hvide roser med eukalyptus og et blankt satinbånd.",
+"h": "#/bryllup"
+},
+{
+"k": "t",
+"t": "Hvide roser, brudeslør og eukalyptus",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Hvide roser, buketroser, fyldte tulipaner, løvemund og eukalyptus",
+"h": "#/p/21"
+},
+{
+"k": "t",
+"t": "Hvide roser, fyldte tulipaner og hvid løvemund. Rent og lyst.",
+"h": "#/buketter"
+},
+{
+"k": "t",
+"t": "Hvide tulipaner og roser",
+"h": "#/buketter"
+},
+{
+"k": "t",
+"t": "Hvide tulipaner og roser, 449 kr.",
+"h": "#/p/21"
+},
+{
+"k": "t",
+"t": "Hvil i fred",
+"h": "#/p/8"
+},
+{
+"k": "t",
+"t": "Hvilken slags vin?",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Hvis ingen åbner døren",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Hvis ingen åbner: stil den ved døren",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Hvor skal buketten hen?",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Hvordan betaler jeg?",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Hvordan holder blomsterne sig længst?",
+"h": "#/faq"
+},
+{
+"k": "t",
+"t": "Hvordan vin returneres, og hvem der betaler for det, skal besluttes.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Hvorfor skal I bruge modtagerens telefonnummer?",
+"h": "#/faq"
+},
+{
+"k": "t",
+"t": "Hvornår kan I levere?",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Hyggevin",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Håndbundne buketter",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Håndskrevet kort",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Højtider",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "I alt",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "I alt, betalt med MobilePay",
+"h": "#/tak"
+},
+{
+"k": "t",
+"t": "I dag",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "I den rigtige version åbner MobilePay nu, og du godkender betalingen i appen. Her kan du prøve, hvad der sker bagefter.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "I kan også ringe til os på",
+"h": "#/bryllup-snak"
+},
+{
+"k": "t",
+"t": "I morgen",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Ikke når du bestiller her på siden, for vi binder buketten frisk til dagen. Har du travlt, så ring til os på",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Ja, tilføj et kort",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Ja, tilføj sørgebånd (+95 kr.)",
+"h": "#/p/8"
+},
+{
+"k": "t",
+"t": "Ja. I kassen kan du skrive en hilsen på op til 200 tegn. Du vælger selv, om dit navn skal stå på kortet. Vil du have hilsenen skrevet i hånden, så vælg et håndskrevet kort under",
+"h": "#/faq"
+},
+{
+"k": "t",
+"t": "Ja. Under",
+"h": "#/faq"
+},
+{
+"k": "t",
+"t": "Ja. Vælg Afhentning i kassen og den dag, du vil hente den. Du finder os på Holmbladsgade 11, 2300 København S. Vi har åbent mandag-fredag 9:30-18:30, lørdag 10:00-18:00 og søndag 10:00-17:00.",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Jeg er fyldt 18 år",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Jeg har læst og accepterer",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Jeg kender ikke nummeret",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Jeres navne",
+"h": "#/bryllup-snak"
+},
+{
+"k": "t",
+"t": "Jul og nytår",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Juni",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Kan jeg bestille blomster til en begravelse?",
+"h": "#/faq"
+},
+{
+"k": "t",
+"t": "Kan jeg få leveret blomster samme dag?",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Kan jeg give vin med buketten?",
+"h": "#/faq"
+},
+{
+"k": "t",
+"t": "Kan jeg hente buketten i butikken?",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Kan jeg skrive et kort til buketten?",
+"h": "#/faq"
+},
+{
+"k": "t",
+"t": "Kaskadebuket, røde roser",
+"h": "#/bryllup"
+},
+{
+"k": "t",
+"t": "Kaskadebuket, røde roser, 795 kr.",
+"h": "#/p/11"
+},
+{
+"k": "t",
+"t": "Kirke eller kapel",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Kirkens adresse",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Kobber, bordeaux og grøn",
+"h": "#/p/10"
+},
+{
+"k": "t",
+"t": "Kom forbi og se alle blomsterne. Her kan du også hente din buket.",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Konfirmation",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Kontakt",
+"h": "#/erhverv"
+},
+{
+"k": "t",
+"t": "Kort",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Kort og vin bliver leveret sammen med en buket. Vælg også en buket.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Kort til buketten",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Kort:",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Kort: Tillykke med dagen!",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Kortet hentes fra Google Maps.",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Kurv",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Kurven er tom",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Kvindernes kampdag",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Kærlighed",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Kærlighed, Valentinsdag og fødselsdag",
+"h": "#/p/19"
+},
+{
+"k": "t",
+"t": "Kærlighed, Valentinsdag, årsdag og fødselsdag",
+"h": "#/p/3"
+},
+{
+"k": "t",
+"t": "Kærlighedsbuket, rød og hvid",
+"h": "#/buketter"
+},
+{
+"k": "t",
+"t": "Kærlighedsbuket, rød og hvid, 329 kr.",
+"h": "#/p/3"
+},
+{
+"k": "t",
+"t": "Kærlighedsbuketter",
+"h": "#/kaerlighed"
+},
+{
+"k": "t",
+"t": "Kærlighedsbuketter og romantiske roser til Valentinsdag den 14. februar. Du kan bestille dem hele året.",
+"h": "#/valentinsdag"
+},
+{
+"k": "t",
+"t": "Lad os tage en snak",
+"h": "#/erhverv"
+},
+{
+"k": "t",
+"t": "Lagt i kurven",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Let duft af roser og frisk eukalyptus",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Let og frisk duft",
+"h": "#/p/21"
+},
+{
+"k": "t",
+"t": "Let rosenduft",
+"h": "#/p/5"
+},
+{
+"k": "t",
+"t": "Let rosenduft og frisk eukalyptus",
+"h": "#/p/19"
+},
+{
+"k": "t",
+"t": "Let rosenduft og frisk fyr",
+"h": "#/p/14"
+},
+{
+"k": "t",
+"t": "Lette sommerbuketter i lyse farver.",
+"h": "#/sommer"
+},
+{
+"k": "t",
+"t": "Levering",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Levering eller afhentning",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Levering fra i morgen",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Levering fra næste dag i tidsrummene",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Levering hertil koster",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Levering, zone 1",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Levering, zone 2",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Levering, zone 3",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Leveringsdag og tidsrum",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Levkøjen dufter sødt og krydret",
+"h": "#/p/22"
+},
+{
+"k": "t",
+"t": "Lige nu",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Liljer er giftige for katte.",
+"h": "#/p/4"
+},
+{
+"k": "t",
+"t": "Liljerne dufter kraftigt",
+"h": "#/p/8"
+},
+{
+"k": "t",
+"t": "Liljerne dufter kraftigt og sødt",
+"h": "#/p/4"
+},
+{
+"k": "t",
+"t": "Lilla og creme",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Lilla og creme, 429 kr.",
+"h": "#/p/16"
+},
+{
+"k": "t",
+"t": "Lilla, creme og bordeaux",
+"h": "#/p/16"
+},
+{
+"k": "t",
+"t": "Luk uden at betale",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Luksusvin",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Lyse og friske blomster, når foråret kommer.",
+"h": "#/foraar"
+},
+{
+"k": "t",
+"t": "Lyse og friske buketter til påskebordet og påskefrokosten.",
+"h": "#/paaske"
+},
+{
+"k": "t",
+"t": "Lyse og rolige buketter til de nye forældre.",
+"h": "#/ny-baby"
+},
+{
+"k": "t",
+"t": "Lyserød, lilla og fersken",
+"h": "#/p/22"
+},
+{
+"k": "t",
+"t": "Lyserøde roser, bordeaux krysantemum og røde nelliker i rosa papir.",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Lyserøde, lilla og ferskenfarvede roser med levkøj og alstroemeria.",
+"h": "#/buketter"
+},
+{
+"k": "t",
+"t": "Læg i kurven",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Læg i kurven,",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Læs mere",
+"h": "#/om"
+},
+{
+"k": "t",
+"t": "Læs, hvordan vi passer på dine oplysninger, i vores",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Lør",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Lørdag",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Man",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Mandag-fredag",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Med MobilePay. Når du trykker på Betal, åbner MobilePay, og du godkender betalingen i appen. Du skal ikke oprette en konto hos os. Er I en virksomhed og vil have en faktura, så ring til os.",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Menu",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Mere fylde og smag. Til fødselsdagen og den gode middag.",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Mest populære",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Mest populære buketter",
+"h": "#/populaere"
+},
+{
+"k": "t",
+"t": "Mest populære lige nu",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Mild duft af roser og gran",
+"h": "#/p/15"
+},
+{
+"k": "t",
+"t": "Mild rosenduft",
+"h": "#/p/18"
+},
+{
+"k": "t",
+"t": "Mindre buket i samme stil som brudebuketten.",
+"h": "#/bryllup"
+},
+{
+"k": "t",
+"t": "MobilePay, som står for betalingen.",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "Modtager",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Modtagerens mobil: 20123456",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Modtagerens mobil: 31 31 31 31",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Modtagerens mobil: 31313131",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Modtagerens mobil: ukendt",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Modtagerens mobilnummer",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Modtagerens navn",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Modtagerens navn, adresse og telefonnummer og teksten på kort og bånd:",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "Modtagerens oplysninger bruger vi kun til at levere buketten. Det er vores legitime interesse (litra f).",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "Mors dag",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Mos, mørkerøde roser, hvide kalla, brudeslør og grønt",
+"h": "#/p/12"
+},
+{
+"k": "t",
+"t": "Motiv",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Månedens buket",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Mørke georginer, hvide lisianthus og blå mandstro.",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Mørkerøde roser, hvide kalla og brudeslør på et hjerte af mos.",
+"h": "#/baare"
+},
+{
+"k": "t",
+"t": "Navn på dørklokken",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Nej. Vaserne på billederne er kun med for at vise buketten, og de følger ikke med. Buketten bliver leveret uden vase. Det står også ved de buketter, der er fotograferet i en vase.",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Nu",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Ny baby",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Næste dag",
+"h": "#/om"
+},
+{
+"k": "t",
+"t": "Ofte stillede spørgsmål",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Om Blomsterhuset",
+"h": "#/om"
+},
+{
+"k": "t",
+"t": "Om dig:",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "Om modtageren:",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "Om os",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Ons",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Oplysninger fra bryllupsformularen bruger vi kun til at kontakte jer om brylluppet (litra b).",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "Orange og ferskenfarvede roser med gyldenris, blå mandstro og løvemund.",
+"h": "#/buketter"
+},
+{
+"k": "t",
+"t": "Orange solskin",
+"h": "#/buketter"
+},
+{
+"k": "t",
+"t": "Orange solskin, 399 kr.",
+"h": "#/p/20"
+},
+{
+"k": "t",
+"t": "Orange, fersken, gul og pink",
+"h": "#/p/20"
+},
+{
+"k": "t",
+"t": "Ordrer og fakturaer:",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "Orkidé og kogler",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Orkidé og kogler, 449 kr.",
+"h": "#/p/15"
+},
+{
+"k": "t",
+"t": "Passer til",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Pastel",
+"h": "#/buketter"
+},
+{
+"k": "t",
+"t": "Pastel, 449 kr.",
+"h": "#/p/22"
+},
+{
+"k": "t",
+"t": "Pink roser og hvide liljer i en rolig, høj buket.",
+"h": "#/baare"
+},
+{
+"k": "t",
+"t": "Pink roser, hvide liljer og løvemund i en høj buket.",
+"h": "#/buketter"
+},
+{
+"k": "t",
+"t": "Pink roser, hvide liljer, løvemund og grønt",
+"h": "#/p/8"
+},
+{
+"k": "t",
+"t": "Pink roser, hvide liljer, løvemund, brudeslør og grønt",
+"h": "#/p/4"
+},
+{
+"k": "t",
+"t": "Pink, hvid og grøn",
+"h": "#/p/4"
+},
+{
+"k": "t",
+"t": "Pleje af blomsterne",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Populære",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Postnummer",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Prisen for levering kommer, når du har skrevet postnummeret.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Privatlivspolitik",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Prototype",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Prototype: Der bliver ikke sendt en mail. Ordren kan ses på admin-siden.",
+"h": "#/tak"
+},
+{
+"k": "t",
+"t": "Prototype: beskeden bliver ikke sendt endnu.",
+"h": "#/bryllup-snak"
+},
+{
+"k": "t",
+"t": "På dage med mange bestillinger, fx Mors dag, kan vi lukke for flere bestillinger. Så står der \"Fuldt\" i kalenderen.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Påske",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Ring 32 54 30 64",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Ring til os på",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Ring til os, så finder vi en løsning, der passer til jer. Vi sender faktura.",
+"h": "#/erhverv"
+},
+{
+"k": "t",
+"t": "Romantiske buketter med roser til kæresten, konen eller hende, du holder af. Hele året, ikke kun til Valentinsdag.",
+"h": "#/kaerlighed"
+},
+{
+"k": "t",
+"t": "Rosa fest",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Rosa fest, 399 kr.",
+"h": "#/p/14"
+},
+{
+"k": "t",
+"t": "Rosa orkidéer, lilla roser, røde nelliker og små grankogler.",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Rosa, bordeaux og grøn",
+"h": "#/p/14"
+},
+{
+"k": "t",
+"t": "Rosa, lilla og dybrød",
+"h": "#/p/15"
+},
+{
+"k": "t",
+"t": "Roser i kobber og bordeaux med gran, bær og små Dannebrogsflag.",
+"h": "#/buketter"
+},
+{
+"k": "t",
+"t": "Roser og liljer",
+"h": "#/buketter"
+},
+{
+"k": "t",
+"t": "Roser og liljer, 399 kr.",
+"h": "#/p/4"
+},
+{
+"k": "t",
+"t": "Roser, anemoner, krysantemum, eukalyptus og thuja",
+"h": "#/p/19"
+},
+{
+"k": "t",
+"t": "Roser, gyldenris, blå mandstro, løvemund og eukalyptus",
+"h": "#/p/20"
+},
+{
+"k": "t",
+"t": "Roser, krysantemum, nelliker, alstroemeria, skimmia, fyr og eukalyptus",
+"h": "#/p/14"
+},
+{
+"k": "t",
+"t": "Roser, levkøj, alstroemeria, lisianthus og eukalyptus",
+"h": "#/p/22"
+},
+{
+"k": "t",
+"t": "Roser, nelliker, orkidé, røde bær, eukalyptus, gran og grankogler",
+"h": "#/p/10"
+},
+{
+"k": "t",
+"t": "Roser, vibeæg, julerose, bregne, sølvblad og eukalyptus",
+"h": "#/p/16"
+},
+{
+"k": "t",
+"t": "Rosé",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Rund brudebuket af røde og cremefarvede roser.",
+"h": "#/bryllup"
+},
+{
+"k": "t",
+"t": "Rød",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Rød, creme og hvid",
+"h": "#/p/5"
+},
+{
+"k": "t",
+"t": "Rød, lilla og bordeaux",
+"h": "#/p/19"
+},
+{
+"k": "t",
+"t": "Røde og cremefarvede roser med brudeslør. Romantisk og klassisk.",
+"h": "#/buketter"
+},
+{
+"k": "t",
+"t": "Røde roser og anemoner",
+"h": "#/buketter"
+},
+{
+"k": "t",
+"t": "Røde roser og anemoner, 429 kr.",
+"h": "#/p/19"
+},
+{
+"k": "t",
+"t": "Røde roser, brudeslør og fint grønt",
+"h": "#/p/11"
+},
+{
+"k": "t",
+"t": "Røde roser, cremefarvede roser og brudeslør",
+"h": "#/p/5"
+},
+{
+"k": "t",
+"t": "Røde roser, lilla anemoner og bordeaux krysantemum med eukalyptus.",
+"h": "#/buketter"
+},
+{
+"k": "t",
+"t": "Se alle buketter",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Se alle populære",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Se alle spørgsmål",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Se bryllupsbuketterne",
+"h": "#/bryllup-snak"
+},
+{
+"k": "t",
+"t": "Se buketten",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Se buketterne",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Se hjertet",
+"h": "#/baare"
+},
+{
+"k": "t",
+"t": "Se mere",
+"h": "#/baare"
+},
+{
+"k": "t",
+"t": "Se også",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Se udvalget",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Send",
+"h": "#/bryllup-snak"
+},
+{
+"k": "t",
+"t": "Send mig en sms, før I ringer",
+"h": "#/bryllup-snak"
+},
+{
+"k": "t",
+"t": "Senest opdateret 30. december 2026.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Sidste hilsen-kort",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Sidste hilsen-kort, 1 stk.",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Sig tak",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Sig tak til mor med en smuk buket. Mors dag er anden søndag i maj.",
+"h": "#/mors-dag"
+},
+{
+"k": "t",
+"t": "Skal I bruge flere blomster til brylluppet?",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Skriv datoen for brylluppet",
+"h": "#/bryllup-snak"
+},
+{
+"k": "t",
+"t": "Skriv din besked",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Skriv gerne til os, før vi ringer (valgfri)",
+"h": "#/bryllup-snak"
+},
+{
+"k": "t",
+"t": "Skriv jeres navne, telefonnummer og datoen for brylluppet, så ringer vi til jer. Sammen finder vi blomster, farver og pris, der passer til jer. Det er helt uforpligtende.",
+"h": "#/bryllup-snak"
+},
+{
+"k": "t",
+"t": "Skriv mit navn på kortet",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Skriv modtagerens nummer, ikke dit eget. Vi ringer kun, hvis vi har svært ved at finde frem til modtageren.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Skriv teksten til båndet",
+"h": "#/p/8"
+},
+{
+"k": "t",
+"t": "Skær stilkene skråt over, brug rent vand og stil buketten køligt og væk fra direkte sol.",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Skær stilkene skråt over, giv dem rent vand hver anden dag, og stil buketten køligt og væk fra direkte sol og frugt.",
+"h": "#/faq"
+},
+{
+"k": "t",
+"t": "Smukke buketter til en mindre pris.",
+"h": "#/under-350"
+},
+{
+"k": "t",
+"t": "Sommer",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Sommerbuketter",
+"h": "#/sommer"
+},
+{
+"k": "t",
+"t": "Spørgsmål",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Spørgsmål til buketten? Ring til os på",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Stil den ved døren",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Studenter",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Sundby Kirke",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Sundby Kirke, Amagerbrogade 140",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Sundby Kirke, Amagerbrogade 140, 2300 København S",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Svag rosenduft",
+"h": "#/p/12"
+},
+{
+"k": "t",
+"t": "Svar om levering, betaling og afhentning. Fandt du ikke svaret, så ring til os på",
+"h": "#/faq"
+},
+{
+"k": "t",
+"t": "Så vi kan ringe, hvis vi ikke kan finde adressen eller modtageren. Vi bruger kun nummeret til leveringen.",
+"h": "#/faq"
+},
+{
+"k": "t",
+"t": "Sådan bestiller du",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Sæson",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Sæt flueben for at acceptere handelsbetingelserne",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Søn",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Søndag",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Søndag 6. december mellem kl. 12 og 15.",
+"h": "#/tak"
+},
+{
+"k": "t",
+"t": "Søndag 6. december, i god tid før bisættelsen kl. 11:00.",
+"h": "#/tak"
+},
+{
+"k": "t",
+"t": "Sørgebånd",
+"h": "#/p/8"
+},
+{
+"k": "t",
+"t": "Tag den med tilbage til butikken",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Tak",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Tak for alt",
+"h": "#/p/8"
+},
+{
+"k": "t",
+"t": "Tak for din bestilling!",
+"h": "#/tak"
+},
+{
+"k": "t",
+"t": "Tak, Sara og Ali!",
+"h": "#/bryllup-snak"
+},
+{
+"k": "t",
+"t": "Tak, fødselsdag og nyt hjem",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Tak, ny baby, konfirmation og forår",
+"h": "#/p/21"
+},
+{
+"k": "t",
+"t": "Tekst på båndet",
+"h": "#/p/8"
+},
+{
+"k": "t",
+"t": "Telefon:",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Telefonnummer",
+"h": "#/bryllup-snak"
+},
+{
+"k": "t",
+"t": "Tidligst dagen efter, du har bestilt. Du vælger selv tidsrummet:",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Tidspunkt for bisættelsen",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til 0999 Min by",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til 1401 København K",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til 2000 Frederiksberg",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til 2100 København Ø",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til 2300 København S",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til 2300 Min by",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til 2500 Valby",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til 2750 Ballerup",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til 2770 Kastrup",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til 2791 Dragør",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til 2800 Kongens Lyngby",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til 8000 Aarhus C",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til 8000 Min by",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til 9999",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til Aarhus C",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til Bo Modtager",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til Bo Modtager, Amagerbrogade 1",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til Bo Modtager, Amagerbrogade 1 1. th",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til Bo Modtager, Amagerbrogade 1 1. th, 2300 København S",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til Min by",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til Modtager Navn",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til Modtager Navn, Holmbladsgade 11",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til Modtager Navn, Holmbladsgade 11 st. tv",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til Modtager Navn, Holmbladsgade 11 st. tv, 2300 København S",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til Sundby Kirke, Amagerbrogade 140, 2300 København S",
+"h": "#/tak"
+},
+{
+"k": "t",
+"t": "Til bisættelse",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til bisættelsen",
+"h": "#/tak"
+},
+{
+"k": "t",
+"t": "Til de helt store dage. En flaske, man husker.",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Til en adresse",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til en bisættelse eller begravelse",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Til forsiden",
+"h": "#/tak"
+},
+{
+"k": "t",
+"t": "Til fødselsdag, tak og kærlighed.",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Til jeres dag",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Til jubilæum, nyt job, nyt hjem og alle de andre store dage.",
+"h": "#/tillykke"
+},
+{
+"k": "t",
+"t": "Til kontoret og butikken",
+"h": "#/erhverv"
+},
+{
+"k": "t",
+"t": "Tilføj kort eller vin",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Tillykke",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Tillykke-buketter",
+"h": "#/tillykke"
+},
+{
+"k": "t",
+"t": "Tir",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Tor",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Tryk på den dag, du vil have buketten.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Uden motiv",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Uden nummer kan det være svært at finde modtageren, og vi kan ikke garantere, at leveringen lykkes.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Udfyld dette felt",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Udkast. Gul tekst skal udfyldes eller besluttes af butikken. Lad en jurist eller revisor læse det igennem, før siden går i luften.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Udskriv",
+"h": "#/tak"
+},
+{
+"k": "t",
+"t": "Udvalg",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Uge 49",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Uge 50",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Under 350 kr.",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Valentinsdag",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Vasen på billedet medfølger ikke",
+"h": "#/p/15"
+},
+{
+"k": "t",
+"t": "Vaserne på billederne følger ikke med.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Ved bryllup:",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "Ved en bisættelse:",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "Vej og husnummer",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Vi aftaler blomster, farver og pris sammen med jer.",
+"h": "#/bryllup"
+},
+{
+"k": "t",
+"t": "Vi bruger ikke cookies til statistik eller reklame. Siden gemmer kun din kurv i din egen browser, så den ikke forsvinder, hvis du lukker siden. Kortet over butikken kommer fra Google Maps og bliver først hentet, når du trykker på \"Vis kort\". Derfor spørger vi ikke om lov til cookies.",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "Vi bruger kun jeres oplysninger til at kontakte jer om brylluppet. Læs mere i vores",
+"h": "#/bryllup-snak"
+},
+{
+"k": "t",
+"t": "Vi får ikke dine kortoplysninger. Betalingen sker hos MobilePay.",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "Vi har åbent mandag-fredag 9:30-18:30, lørdag 10:00-18:00 og søndag 10:00-17:00. Bestil senest dagen før. Skal det gå hurtigere, så ring til os på",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Vi kender ikke postnummeret 0999. Tjek, at det er rigtigt.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Vi kender ikke postnummeret 9999. Tjek, at det er rigtigt.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Vi kører buketten ud til modtageren.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Vi laver blomster til kontorer, butikker, restauranter og hoteller. Virksomheder kan betale med faktura.",
+"h": "#/erhverv"
+},
+{
+"k": "t",
+"t": "Vi leverer buketten i kirken eller kapellet i god tid før ceremonien.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Vi opbevarer buketten kølig hos os på Holmbladsgade 11, og du eller modtageren kan hente den, når det passer. Vi giver besked.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Vi ringer altid på først og prøver at give den personligt. Hvis ingen åbner, stiller vi buketten forsvarligt ved indgangen.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Vi ringer altid på først. Når du bestiller, vælger du, om vi skal stille buketten forsvarligt ved døren eller tage den med tilbage til butikken, hvor den kan hentes.",
+"h": "#/faq"
+},
+{
+"k": "t",
+"t": "Vi ringer altid på. Hvis ingen åbner, gør vi det, du har valgt: Vi stiller buketten forsvarligt ved døren, eller vi tager den med tilbage til butikken, hvor den kan hentes. Når buketten er stillet ved døren, er den modtagerens ansvar.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Vi ringer til jer på 20 30 40 50 snarest og taler om jeres bryllup den 12. juni 2027. Vi sender en sms, før vi ringer.",
+"h": "#/bryllup-snak"
+},
+{
+"k": "t",
+"t": "Vi savner dig",
+"h": "#/p/8"
+},
+{
+"k": "t",
+"t": "Vi skriver din hilsen i hånden på et smukt kort, som følger med buketten.",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Vi skriver din hilsen i hånden. Selve hilsenen skriver du i kassen.",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Vi sælger aldrig dine oplysninger og giver dem ikke videre til reklame.",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "Vi sælger kun vin til personer over 18 år.",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Vi sælger kun vin til personer, der er fyldt 18 år.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Vil I tale med os først?",
+"h": "#/p/5"
+},
+{
+"k": "t",
+"t": "Vin",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Vinter",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Vinterbuketter",
+"h": "#/vinter"
+},
+{
+"k": "t",
+"t": "Vis kort",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Vælg",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Vælg dag",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Vælg dagen for bisættelsen",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Vælg dagen for bisættelsen i kalenderen, og skriv kirkens adresse herunder.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Vælg dagen i kassen, og hent buketten på Holmbladsgade 11. Vi har åbent mandag-fredag 9:30-18:30, lørdag 10:00-18:00 og søndag 10:00-17:00.",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Vælg din buket",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "Vælg en buket for at komme i gang.",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Vælg en dag i kalenderen",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Vælg et tidsrum",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Vælg først et motiv.",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Vælg først hvilken slags vin du vil have.",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Vælg først, hvor meget vinen må koste. Bagefter vælger du rød, hvid, bobler eller rosé.",
+"h": "#/gaver"
+},
+{
+"k": "t",
+"t": "Vælg hvad vi skal gøre, hvis ingen åbner døren",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Vælg tidspunkt",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Vælg tidspunktet for bisættelsen",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Vælg tidsrum",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "Vælg tidsrum:",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "af 200 tegn",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "af 80 tegn i alt, så teksten kan stå pænt på båndet.",
+"h": "#/p/8"
+},
+{
+"k": "t",
+"t": "afdødes navn, kirke eller kapel og tidspunktet.",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "beløb tilføjes",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "dec",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "eller",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "er fuldt booket. Ring til os på",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "finder du bårebuketter, hjerter og gravdekorationer. Vi kan levere til kirken, kapellet eller hjemmet. Ring gerne, hvis du vil have hjælp til at vælge.",
+"h": "#/faq"
+},
+{
+"k": "t",
+"t": "fra 35 kr.",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "fra 99 kr.",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "handelsbetingelserne",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "i butikken (vælg dag)",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "jeres navne, telefonnummer, bryllupsdato og jeres besked.",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "kl. 10-12",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "kl. 11:00",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "kl. 12-15",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "leveringstidsrum",
+"h": "#/om"
+},
+{
+"k": "t",
+"t": "morgen",
+"h": "#/"
+},
+{
+"k": "t",
+"t": "naevneneshus.dk",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "navn, adresse, telefonnummer og evt. navnet på dørklokken.",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "navn, e-mail og telefonnummer.",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "nov",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "privatlivspolitik",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "slettes 12 måneder efter brylluppet, eller tidligere, hvis I ikke bestiller hos os.",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "slettes 12 måneder efter leveringen.",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "søndag 6. december",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "søndag 6. december, kl. 10-12",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "søndag 6. december, kl. 11:00",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "søndag 6. december, kl. 12-15",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "teksten på kortet og på sørgebåndet.",
+"h": "#/privatliv"
+},
+{
+"k": "t",
+"t": "test@example.com",
+"h": "#/tak"
+},
+{
+"k": "t",
+"t": "tidligste levering",
+"h": "#/om"
+},
+{
+"k": "t",
+"t": "tilføjes",
+"h": "#/kasse"
+},
+{
+"k": "t",
+"t": "vælger du mellem tre prisniveauer og derefter rød, hvid, bobler eller rosé. Vinen bliver leveret sammen med buketten. Vi sælger kun vin til personer over 18 år.",
+"h": "#/faq"
+},
+{
+"k": "t",
+"t": "· Ring",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Åbningstider",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Årets højtider",
+"h": "#/p/2"
+},
+{
+"k": "t",
+"t": "Æret være dit minde",
+"h": "#/p/8"
+},
+{
+"k": "t",
+"t": "år på Holmbladsgade",
+"h": "#/om"
+}
+]

@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:color="http://www.omg.org/spec/BPMN/non-normative/color/1.0" id="Definitions_bp-05-cancel-and-refund" targetNamespace="https://blomsterhusetkbh.dk/bpmn" exporter="Blomsterhuset docs" exporterVersion="1.0">
+  <bpmn:collaboration id="Collaboration_bp-05-cancel-and-refund">
+    <bpmn:documentation>What happens when a customer wants to cancel a paid order. Rule decided 13 December 2026 (A27, terms section 9): by phone; the day before at the latest, bridal bouquets 2 days before; later cancellations have no guaranteed refund.</bpmn:documentation>
+    <bpmn:participant id="P_cust" name="Customer" />
+    <bpmn:participant id="P_shop" name="Blomsterhuset" processRef="Process_P_shop" />
+    <bpmn:participant id="P_mp" name="MobilePay (planned)" />
+    <bpmn:messageFlow id="M_P_cust_s0" name="Phone call" sourceRef="P_cust" targetRef="s0" />
+    <bpmn:messageFlow id="M_w6_P_mp" name="Refund request" sourceRef="w6" targetRef="P_mp" />
+    <bpmn:textAnnotation id="n1"><bpmn:text>In time: the day before at the latest; bridal bouquets 2 days before (A27, terms section 9)</bpmn:text></bpmn:textAnnotation>
+    <bpmn:association id="n1_a" associationDirection="None" sourceRef="n1" targetRef="s2" />
+    <bpmn:textAnnotation id="n2"><bpmn:text>One payment covers the whole purchase, but refunds are made per delivery</bpmn:text></bpmn:textAnnotation>
+    <bpmn:association id="n2_a" associationDirection="None" sourceRef="n2" targetRef="w6" />
+    <bpmn:textAnnotation id="n4"><bpmn:text>Until MobilePay is connected, the money is paid back by hand in MobilePay</bpmn:text></bpmn:textAnnotation>
+    <bpmn:association id="n4_a" associationDirection="None" sourceRef="n4" targetRef="w8" />
+    <bpmn:textAnnotation id="n3"><bpmn:text>A credit note for the invoice is not made yet</bpmn:text></bpmn:textAnnotation>
+    <bpmn:association id="n3_a" associationDirection="None" sourceRef="n3" targetRef="w4" />
+  </bpmn:collaboration>
+  <bpmn:process id="Process_P_shop" name="Blomsterhuset" isExecutable="false">
+    <bpmn:laneSet id="LaneSet_P_shop">
+      <bpmn:lane id="L_ord" name="Order handling">
+        <bpmn:flowNodeRef>s0</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>s1</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>s2</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>s3n</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>s4x</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>s5n</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>m4</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>s3</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="L_web" name="Webshop (automated)">
+        <bpmn:flowNodeRef>w4</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>w6</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>w8</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="s0" name="Customer calls to cancel">
+      <bpmn:outgoing>F_s0_s1</bpmn:outgoing>
+      <bpmn:messageEventDefinition id="s0_def" />
+    </bpmn:startEvent>
+    <bpmn:userTask id="s1" name="Find the order in the admin">
+      <bpmn:incoming>F_s0_s1</bpmn:incoming>
+      <bpmn:outgoing>F_s1_s2</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:exclusiveGateway id="s2" name="Called in time?">
+      <bpmn:incoming>F_s1_s2</bpmn:incoming>
+      <bpmn:outgoing>F_s2_s3n</bpmn:outgoing>
+      <bpmn:outgoing>F_s2_m4</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:userTask id="s3n" name="Decide if the money is paid back anyway">
+      <bpmn:incoming>F_s2_s3n</bpmn:incoming>
+      <bpmn:outgoing>F_s3n_s4x</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:exclusiveGateway id="s4x" name="Pay back?">
+      <bpmn:incoming>F_s3n_s4x</bpmn:incoming>
+      <bpmn:outgoing>F_s4x_s5n</bpmn:outgoing>
+      <bpmn:outgoing>F_s4x_m4</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:endEvent id="s5n" name="Order kept">
+      <bpmn:incoming>F_s4x_s5n</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:exclusiveGateway id="m4" name="">
+      <bpmn:incoming>F_s2_m4</bpmn:incoming>
+      <bpmn:incoming>F_s4x_m4</bpmn:incoming>
+      <bpmn:outgoing>F_m4_s3</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:userTask id="s3" name="Choose 'Cancel the order and refund' and confirm">
+      <bpmn:incoming>F_m4_s3</bpmn:incoming>
+      <bpmn:outgoing>F_s3_w4</bpmn:outgoing>
+    </bpmn:userTask>
+    <bpmn:serviceTask id="w4" name="Mark the order as cancelled and refunded">
+      <bpmn:incoming>F_s3_w4</bpmn:incoming>
+      <bpmn:outgoing>F_w4_w6</bpmn:outgoing>
+    </bpmn:serviceTask>
+    <bpmn:sendTask id="w6" name="Ask MobilePay to pay the money back">
+      <bpmn:incoming>F_w4_w6</bpmn:incoming>
+      <bpmn:outgoing>F_w6_w8</bpmn:outgoing>
+    </bpmn:sendTask>
+    <bpmn:endEvent id="w8" name="Refunded">
+      <bpmn:incoming>F_w6_w8</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="F_s0_s1" sourceRef="s0" targetRef="s1" />
+    <bpmn:sequenceFlow id="F_s1_s2" sourceRef="s1" targetRef="s2" />
+    <bpmn:sequenceFlow id="F_s2_s3n" name="No" sourceRef="s2" targetRef="s3n" />
+    <bpmn:sequenceFlow id="F_s2_m4" name="Yes" sourceRef="s2" targetRef="m4" />
+    <bpmn:sequenceFlow id="F_s3n_s4x" sourceRef="s3n" targetRef="s4x" />
+    <bpmn:sequenceFlow id="F_s4x_s5n" name="No" sourceRef="s4x" targetRef="s5n" />
+    <bpmn:sequenceFlow id="F_s4x_m4" name="Yes" sourceRef="s4x" targetRef="m4" />
+    <bpmn:sequenceFlow id="F_m4_s3" sourceRef="m4" targetRef="s3" />
+    <bpmn:sequenceFlow id="F_s3_w4" sourceRef="s3" targetRef="w4" />
+    <bpmn:sequenceFlow id="F_w4_w6" sourceRef="w4" targetRef="w6" />
+    <bpmn:sequenceFlow id="F_w6_w8" sourceRef="w6" targetRef="w8" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="Diagram_bp-05-cancel-and-refund">
+    <bpmndi:BPMNPlane id="Plane_bp-05-cancel-and-refund" bpmnElement="Collaboration_bp-05-cancel-and-refund">
+      <bpmndi:BPMNShape id="P_cust_di" bpmnElement="P_cust" isHorizontal="true"><dc:Bounds x="93" y="20" width="518" height="58" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="P_shop_di" bpmnElement="P_shop" isHorizontal="true"><dc:Bounds x="60" y="122" width="1414" height="472" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="L_ord_di" bpmnElement="L_ord" isHorizontal="true"><dc:Bounds x="90" y="122" width="1384" height="256" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="L_web_di" bpmnElement="L_web" isHorizontal="true"><dc:Bounds x="90" y="378" width="1384" height="216" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="P_mp_di" bpmnElement="P_mp" isHorizontal="true"><dc:Bounds x="1031" y="638" width="268" height="58" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="s0_di" bpmnElement="s0"><dc:Bounds x="150" y="287" width="36" height="36" /><bpmndi:BPMNLabel><dc:Bounds x="123" y="328" width="90" height="28" /></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="s1_di" bpmnElement="s1" color:background-color="#e6f2ea" color:border-color="#2f6b4f"><dc:Bounds x="226" y="265" width="120" height="80" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="s2_di" bpmnElement="s2" isMarkerVisible="true"><dc:Bounds x="386" y="280" width="50" height="50" /><bpmndi:BPMNLabel><dc:Bounds x="366" y="335" width="90" height="14" /></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="s3n_di" bpmnElement="s3n" color:background-color="#e6f2ea" color:border-color="#2f6b4f"><dc:Bounds x="476" y="155" width="120" height="80" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="s4x_di" bpmnElement="s4x" isMarkerVisible="true"><dc:Bounds x="636" y="170" width="50" height="50" /><bpmndi:BPMNLabel><dc:Bounds x="616" y="150" width="90" height="14" /></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="s5n_di" bpmnElement="s5n"><dc:Bounds x="768" y="177" width="36" height="36" /><bpmndi:BPMNLabel><dc:Bounds x="810" y="188" width="90" height="14" /></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="m4_di" bpmnElement="m4" isMarkerVisible="true"><dc:Bounds x="636" y="280" width="50" height="50" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="s3_di" bpmnElement="s3" color:background-color="#e6f2ea" color:border-color="#2f6b4f"><dc:Bounds x="726" y="265" width="120" height="80" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="w4_di" bpmnElement="w4" color:background-color="#e8f0fb" color:border-color="#3d6aa8"><dc:Bounds x="886" y="411" width="120" height="80" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="w6_di" bpmnElement="w6" color:background-color="#e8f0fb" color:border-color="#3d6aa8"><dc:Bounds x="1046" y="411" width="120" height="80" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="w8_di" bpmnElement="w8"><dc:Bounds x="1206" y="433" width="36" height="36" /><bpmndi:BPMNLabel><dc:Bounds x="1179" y="474" width="90" height="14" /></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="F_s0_s1_di" bpmnElement="F_s0_s1"><di:waypoint x="186" y="305" /><di:waypoint x="226" y="305" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_s1_s2_di" bpmnElement="F_s1_s2"><di:waypoint x="346" y="305" /><di:waypoint x="386" y="305" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_s2_s3n_di" bpmnElement="F_s2_s3n"><di:waypoint x="411" y="280" /><di:waypoint x="411" y="195" /><di:waypoint x="476" y="195" /><bpmndi:BPMNLabel><dc:Bounds x="417" y="262" width="16" height="14" /></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_s2_m4_di" bpmnElement="F_s2_m4"><di:waypoint x="436" y="305" /><di:waypoint x="636" y="305" /><bpmndi:BPMNLabel><dc:Bounds x="441" y="288" width="23" height="14" /></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_s3n_s4x_di" bpmnElement="F_s3n_s4x"><di:waypoint x="596" y="195" /><di:waypoint x="636" y="195" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_s4x_s5n_di" bpmnElement="F_s4x_s5n"><di:waypoint x="686" y="195" /><di:waypoint x="768" y="195" /><bpmndi:BPMNLabel><dc:Bounds x="691" y="178" width="16" height="14" /></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_s4x_m4_di" bpmnElement="F_s4x_m4"><di:waypoint x="661" y="220" /><di:waypoint x="661" y="280" /><bpmndi:BPMNLabel><dc:Bounds x="667" y="224" width="23" height="14" /></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_m4_s3_di" bpmnElement="F_m4_s3"><di:waypoint x="686" y="305" /><di:waypoint x="726" y="305" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_s3_w4_di" bpmnElement="F_s3_w4"><di:waypoint x="846" y="305" /><di:waypoint x="866" y="305" /><di:waypoint x="866" y="451" /><di:waypoint x="886" y="451" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_w4_w6_di" bpmnElement="F_w4_w6"><di:waypoint x="1006" y="451" /><di:waypoint x="1046" y="451" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="F_w6_w8_di" bpmnElement="F_w6_w8"><di:waypoint x="1166" y="451" /><di:waypoint x="1206" y="451" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="M_P_cust_s0_di" bpmnElement="M_P_cust_s0"><di:waypoint x="168" y="78" /><di:waypoint x="168" y="287" /><bpmndi:BPMNLabel><dc:Bounds x="174" y="93" width="90" height="14" /></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="M_w6_P_mp_di" bpmnElement="M_w6_P_mp"><di:waypoint x="1106" y="491" /><di:waypoint x="1106" y="638" /><bpmndi:BPMNLabel><dc:Bounds x="1112" y="609" width="90" height="14" /></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="n1_di" bpmnElement="n1" color:border-color="#1f5f8b"><dc:Bounds x="216" y="155" width="165" height="70" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="n1_a_di" bpmnElement="n1_a" color:border-color="#1f5f8b"><di:waypoint x="381" y="225" /><di:waypoint x="386" y="280" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="n2_di" bpmnElement="n2" color:border-color="#a35a00"><dc:Bounds x="1118" y="501" width="190" height="55" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="n2_a_di" bpmnElement="n2_a" color:border-color="#a35a00"><di:waypoint x="1166" y="501" /><di:waypoint x="1166" y="491" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="n4_di" bpmnElement="n4" color:border-color="#a35a00"><dc:Bounds x="1264" y="421" width="190" height="55" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="n4_a_di" bpmnElement="n4_a" color:border-color="#a35a00"><di:waypoint x="1264" y="448" /><di:waypoint x="1242" y="448" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNShape id="n3_di" bpmnElement="n3" color:border-color="#a35a00"><dc:Bounds x="876" y="501" width="150" height="55" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="n3_a_di" bpmnElement="n3_a" color:border-color="#a35a00"><di:waypoint x="951" y="501" /><di:waypoint x="951" y="491" /></bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

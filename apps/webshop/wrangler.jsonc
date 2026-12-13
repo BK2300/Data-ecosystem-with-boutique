@@ -1,0 +1,42 @@
+{
+  // Blomsterhuset webshop: the shop (public/, made by scripts/build.py) and the server (src/) as one Cloudflare Worker.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "blomsterhuset",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    // /buketter is served from buketter.html (the pages made ahead of time by scripts/build.py)
+    "html_handling": "auto-trailing-slash",
+    // any other address gets the shop page, which then shows the right page itself
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "blomsterhuset_faktura",
+      "database_id": "285f9bfa-5c13-4d9c-a695-f5749ee18a8b",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "vars": {
+    // "1" while the site is a prototype: the test payment window is allowed. Remove when MobilePay is connected.
+    "PROTOTYPE": "1",
+    "ADMIN_USER": "tuski",
+    // links in the receipt e-mail point here
+    "SITE_URL": "https://blomsterhusetkbh.dk",
+    // receipts by e-mail: "cloudflare" (Cloudflare Email Service, turn on send_email below; needs Workers Paid)
+    // or "resend" (Resend, set the secret RESEND_API_KEY). Empty: no e-mails are sent.
+    "MAIL_VIA": "resend",
+    "MAIL_FROM": "kvittering@blomsterhusetkbh.dk",
+    // where answers to the receipt go. Empty: the e-mail asks the customer to call instead
+    "MAIL_REPLY_TO": ""
+  },
+  // Cloudflare Email Service. Remove the // on the next line when MAIL_VIA is "cloudflare"
+  // "send_email": [{ "name": "EMAIL" }],
+  // every night at 03:17 UTC: delete personal data that is no longer needed
+  "triggers": { "crons": ["17 3 * * *"] },
+  "observability": { "enabled": true }
+}

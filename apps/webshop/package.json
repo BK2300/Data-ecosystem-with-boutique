@@ -1,0 +1,16 @@
+{
+  "name": "blomsterhuset",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "python scripts/build.py",
+    "build:launch": "python scripts/build.py --launch",
+    "preview": "python scripts/build_preview.py ../../out/preview.html",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "description": "Blomsterhuset webshop: Cloudflare Worker with D1, static prerendered pages and receipts by email"
+}

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560">
+<rect width="1200" height="560" fill="#ffffff"/>
+<text x="24" y="34" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" fill="#1a1a1a" text-anchor="start">Blomsterhuset: process landscape (level 0)</text>
+<text x="24" y="56" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="normal" fill="#6b6b6b" text-anchor="start">What the shop does, and which BPMN model in this folder describes each part. December 2026.</text>
+<text x="24" y="133.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#6b6b6b" text-anchor="start">Management</text>
+<rect x="150.0" y="80" width="329.3333333333333" height="96" rx="8" fill="#f6f7f8" stroke="#9aa4ad" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="164.0" y="104" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">M1  Plan bouquets and prices</text>
+<text x="164.0" y="124" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" fill="#6b6b6b" text-anchor="start">One price per bouquet (A18)</text>
+<text x="164.0" y="161" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" fill="#6b6b6b" text-anchor="start" font-style="italic">Not modelled yet</text>
+<rect x="495.3333333333333" y="80" width="329.3333333333333" height="96" rx="8" fill="#f6f7f8" stroke="#9aa4ad" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="509.3333333333333" y="104" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">M2  Plan capacity and peak days</text>
+<text x="509.3333333333333" y="124" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" fill="#6b6b6b" text-anchor="start">Daily limits in the admin (A4, A16)</text>
+<text x="509.3333333333333" y="161" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" fill="#6b6b6b" text-anchor="start" font-style="italic">Not modelled yet</text>
+<rect x="840.6666666666666" y="80" width="329.3333333333333" height="96" rx="8" fill="#f6f7f8" stroke="#9aa4ad" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="854.6666666666666" y="104" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">M3  Follow up on sales</text>
+<text x="854.6666666666666" y="124" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" fill="#6b6b6b" text-anchor="start">Dashboard, roadmap phase 7</text>
+<text x="854.6666666666666" y="161" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" fill="#6b6b6b" text-anchor="start" font-style="italic">Not modelled yet</text>
+<text x="150" y="214" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" fill="#6b6b6b" text-anchor="start">From: a customer who wants to send flowers</text>
+<text x="1170" y="214" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" fill="#6b6b6b" text-anchor="end">To: a bouquet delivered on time, and a customer who orders again</text>
+<text x="24" y="275.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#6b6b6b" text-anchor="start">Core</text>
+<polygon points="150.0,226.0 349.6,226.0 371.6,270.0 349.6,314.0 150.0,314.0" fill="#e6f2ea" stroke="#2f6b4f" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="249.8" y="264.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#2f6b4f" text-anchor="middle">C1  Be found</text>
+<text x="249.8" y="284.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" fill="#2f6b4f" text-anchor="middle">Google, website (strategy)</text>
+<text x="249.8" y="338" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" fill="#6b6b6b" text-anchor="middle" font-style="italic">Not modelled yet</text>
+<polygon points="349.6,226.0 549.2,226.0 571.2,270.0 549.2,314.0 349.6,314.0 371.6,270.0" fill="#2f6b4f" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="460.40000000000003" y="264.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">C2  Take the order</text>
+<text x="460.40000000000003" y="284.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" fill="#d7eadf" text-anchor="middle">Portal today, webshop to-be</text>
+<rect x="376.40000000000003" y="324" width="52" height="20" rx="10" fill="#e8f0fb" stroke="#1f5f8b" stroke-width="1"/>
+<text x="402.40000000000003" y="338" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1f5f8b" text-anchor="middle">BP-01</text>
+<rect x="434.40000000000003" y="324" width="52" height="20" rx="10" fill="#e8f0fb" stroke="#1f5f8b" stroke-width="1"/>
+<text x="460.40000000000003" y="338" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1f5f8b" text-anchor="middle">BP-02</text>
+<rect x="492.40000000000003" y="324" width="52" height="20" rx="10" fill="#e8f0fb" stroke="#1f5f8b" stroke-width="1"/>
+<text x="518.4000000000001" y="338" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1f5f8b" text-anchor="middle">BP-03</text>
+<polygon points="549.2,226.0 748.8,226.0 770.8,270.0 748.8,314.0 549.2,314.0 571.2,270.0" fill="#2f6b4f" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="660.0" y="264.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">C3  Prepare</text>
+<text x="660.0" y="284.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" fill="#d7eadf" text-anchor="middle">Print sheets, bind bouquets</text>
+<rect x="605.0" y="324" width="52" height="20" rx="10" fill="#e8f0fb" stroke="#1f5f8b" stroke-width="1"/>
+<text x="631.0" y="338" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1f5f8b" text-anchor="middle">BP-02</text>
+<rect x="663.0" y="324" width="52" height="20" rx="10" fill="#e8f0fb" stroke="#1f5f8b" stroke-width="1"/>
+<text x="689.0" y="338" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1f5f8b" text-anchor="middle">BP-04</text>
+<polygon points="748.8,226.0 948.4,226.0 970.4,270.0 948.4,314.0 748.8,314.0 770.8,270.0" fill="#2f6b4f" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="859.5999999999999" y="264.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">C4  Deliver or hand over</text>
+<text x="859.5999999999999" y="284.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" fill="#d7eadf" text-anchor="middle">Driving list, slips, status</text>
+<rect x="804.5999999999999" y="324" width="52" height="20" rx="10" fill="#e8f0fb" stroke="#1f5f8b" stroke-width="1"/>
+<text x="830.5999999999999" y="338" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1f5f8b" text-anchor="middle">BP-02</text>
+<rect x="862.5999999999999" y="324" width="52" height="20" rx="10" fill="#e8f0fb" stroke="#1f5f8b" stroke-width="1"/>
+<text x="888.5999999999999" y="338" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1f5f8b" text-anchor="middle">BP-04</text>
+<polygon points="948.4,226.0 1148.0,226.0 1170.0,270.0 1148.0,314.0 948.4,314.0 970.4,270.0" fill="#2f6b4f" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="1059.2" y="264.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">C5  After-sales</text>
+<text x="1059.2" y="284.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="normal" fill="#d7eadf" text-anchor="middle">Receipt, cancel, refund</text>
+<rect x="1004.2" y="324" width="52" height="20" rx="10" fill="#e8f0fb" stroke="#1f5f8b" stroke-width="1"/>
+<text x="1030.2" y="338" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1f5f8b" text-anchor="middle">BP-03</text>
+<rect x="1062.2" y="324" width="52" height="20" rx="10" fill="#e8f0fb" stroke="#1f5f8b" stroke-width="1"/>
+<text x="1088.2" y="338" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1f5f8b" text-anchor="middle">BP-05</text>
+<text x="24" y="421.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#6b6b6b" text-anchor="start">Support</text>
+<rect x="150.0" y="368" width="243.0" height="96" rx="8" fill="#f6f7f8" stroke="#9aa4ad" stroke-width="1.2"/>
+<text x="164.0" y="392" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">S1  Payments and bookkeeping</text>
+<text x="164.0" y="412" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" fill="#6b6b6b" text-anchor="start">MobilePay, invoices</text>
+<rect x="164.0" y="434" width="52" height="20" rx="10" fill="#e8f0fb" stroke="#1f5f8b" stroke-width="1"/>
+<text x="190.0" y="448" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1f5f8b" text-anchor="middle">BP-03</text>
+<rect x="222.0" y="434" width="52" height="20" rx="10" fill="#e8f0fb" stroke="#1f5f8b" stroke-width="1"/>
+<text x="248.0" y="448" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1f5f8b" text-anchor="middle">BP-05</text>
+<rect x="409.0" y="368" width="243.0" height="96" rx="8" fill="#f6f7f8" stroke="#9aa4ad" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="423.0" y="392" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">S2  Buy flowers and materials</text>
+<text x="423.0" y="412" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" fill="#6b6b6b" text-anchor="start">Interview question 3</text>
+<text x="423.0" y="449" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" fill="#6b6b6b" text-anchor="start" font-style="italic">Not modelled yet</text>
+<rect x="668.0" y="368" width="243.0" height="96" rx="8" fill="#f6f7f8" stroke="#9aa4ad" stroke-width="1.2"/>
+<text x="682.0" y="392" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">S3  Webshop and admin</text>
+<text x="682.0" y="412" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" fill="#6b6b6b" text-anchor="start">The automated lanes</text>
+<rect x="682.0" y="434" width="52" height="20" rx="10" fill="#e8f0fb" stroke="#1f5f8b" stroke-width="1"/>
+<text x="708.0" y="448" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1f5f8b" text-anchor="middle">BP-02</text>
+<rect x="740.0" y="434" width="52" height="20" rx="10" fill="#e8f0fb" stroke="#1f5f8b" stroke-width="1"/>
+<text x="766.0" y="448" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1f5f8b" text-anchor="middle">BP-03</text>
+<rect x="798.0" y="434" width="52" height="20" rx="10" fill="#e8f0fb" stroke="#1f5f8b" stroke-width="1"/>
+<text x="824.0" y="448" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1f5f8b" text-anchor="middle">BP-05</text>
+<rect x="927.0" y="368" width="243.0" height="96" rx="8" fill="#f6f7f8" stroke="#9aa4ad" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="941.0" y="392" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" fill="#1a1a1a" text-anchor="start">S4  Privacy and data deletion</text>
+<text x="941.0" y="412" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" fill="#6b6b6b" text-anchor="start">Nightly job (ADR 0005)</text>
+<text x="941.0" y="449" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" fill="#6b6b6b" text-anchor="start" font-style="italic">Not modelled yet</text>
+<rect x="150" y="500" width="26" height="16" rx="3" fill="#2f6b4f"/>
+<text x="184" y="513" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" fill="#6b6b6b" text-anchor="start">Modelled in BPMN</text>
+<rect x="320" y="500" width="26" height="16" rx="3" fill="#e6f2ea" stroke="#2f6b4f" stroke-dasharray="4 3"/>
+<text x="354" y="513" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" fill="#6b6b6b" text-anchor="start">Not modelled yet</text>
+<rect x="490" y="498" width="52" height="20" rx="10" fill="#e8f0fb" stroke="#1f5f8b" stroke-width="1"/>
+<text x="516.0" y="512" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#1f5f8b" text-anchor="middle">BP-0x</text>
+<text x="550" y="513" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" fill="#6b6b6b" text-anchor="start">The model that describes it (see 04-business-processes.md)</text>
+</svg>
